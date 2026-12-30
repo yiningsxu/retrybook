@@ -1,0 +1,15 @@
+{
+  "id":"./",
+  "name":"拾题 · 离线错题本",
+  "short_name":"拾题",
+  "lang":"zh-CN",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#fafaf8",
+  "theme_color":"#fafaf8",
+  "icons":[
+    {"src":"./icon-192.png","type":"image/png","sizes":"192x192"},
+    {"src":"./icon-512.png","type":"image/png","sizes":"512x512"}
+  ]
+}
