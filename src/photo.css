@@ -1,0 +1,243 @@
+.photo {
+  min-width: 0;
+  align-self: start;
+  container-type: inline-size;
+}
+.photo.photo-drag {
+  outline: 2px solid #e95b32;
+  outline-offset: 2px;
+}
+.photo input[type='file'][hidden] {
+  display: none;
+}
+.photo .photo-title {
+  margin-bottom: 16px;
+}
+.photo .photo-title h2 {
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 0;
+}
+.photo button {
+  cursor: pointer;
+}
+.photo button:disabled {
+  cursor: default;
+  opacity: 0.48;
+}
+.photo .photo-remove {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #85766c;
+  background: none;
+  border: 0;
+  padding: 6px 0;
+  font-size: 13px;
+}
+.photo .photo-remove:hover {
+  color: #c24a28;
+}
+.photo .photo-drop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 310px;
+  padding: 32px 14px;
+  background: #fffbf7;
+  border: 1.5px dashed #e5c7ae;
+  border-radius: 15px;
+  text-align: center;
+}
+.photo .photo-icon {
+  display: grid;
+  place-items: center;
+  color: #e95b32;
+  width: 76px;
+  height: 76px;
+  border-radius: 25px;
+  background: #feecdf;
+  margin-bottom: 19px;
+  transform: rotate(-6deg);
+}
+.photo .photo-icon svg {
+  transform: rotate(6deg);
+}
+.photo .photo-drop strong {
+  font-size: 17px;
+}
+.photo .photo-drop p {
+  color: #73736d;
+  margin: 7px 0 22px;
+  font-size: 14px;
+}
+.photo .photo-drop small {
+  color: #807d76;
+  margin-top: 15px;
+  font-size: 12px;
+}
+.photo .photo-choices,
+.photo .photo-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.photo .photo-choices .btn,
+.photo .photo-controls .btn {
+  padding: 0 14px;
+  min-height: 43px;
+  white-space: nowrap;
+  font-size: 14px;
+  justify-content: center;
+}
+.photo .photo-drop .btn {
+  min-width: 110px;
+}
+.photo .photo-privacy,
+.photo .photo-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: #73736d;
+  margin: 16px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.photo .photo-privacy svg,
+.photo .photo-message svg {
+  flex: none;
+  margin-top: 2px;
+  color: #518867;
+}
+.photo .photo-view {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f6f5f1;
+  overflow: hidden;
+  min-height: 150px;
+  padding: 10px;
+  border: 1px solid #ebe9e3;
+  border-radius: 13px;
+}
+.photo .photo-paper {
+  position: relative;
+  max-width: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+  overflow: hidden;
+  box-shadow: 0 1px 5px #4b3e250c;
+}
+.photo .photo-paper.selecting {
+  cursor: crosshair;
+  touch-action: none;
+}
+.photo .photo-paper img {
+  pointer-events: none;
+  display: block;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-height: 450px;
+}
+.photo .photo-rect {
+  position: absolute;
+  pointer-events: none;
+  border: 2px solid #e95b32;
+  box-shadow: 0 0 0 1000px #302c2355;
+}
+.photo .photo-rect.cover {
+  background: white;
+  box-shadow: none;
+  border: 1px dashed #e95b32;
+}
+.photo .photo-tools {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: 12px;
+}
+.photo .photo-tools button {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 0;
+  font-size: 13px;
+  background: white;
+  color: #514f49;
+  border-radius: 9px;
+  border: 1px solid #ebe8e0;
+}
+.photo .photo-tools button svg {
+  width: 18px;
+  height: 18px;
+}
+.photo .photo-tools button[aria-pressed='true'],
+.photo .photo-tools button:enabled:hover {
+  background: #fff1e8;
+  color: #cb4721;
+  border-color: #ffc7a9;
+}
+.photo .photo-tip,
+.photo .photo-error,
+.photo .photo-hint {
+  color: #73736d;
+  margin: 12px 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.photo .photo-hint {
+  color: #b04627;
+  background: #fff6ed;
+  border-radius: 8px;
+  padding: 9px;
+}
+.photo .photo-error {
+  color: #b23929;
+}
+.photo .photo-message {
+  color: #41765f;
+}
+.photo .photo-controls {
+  justify-content: space-between;
+}
+.photo .photo-controls .photo-choices .btn.primary {
+  background: white;
+  color: #45443e;
+  border: 1px solid #e3e1d9;
+  box-shadow: none;
+}
+.photo .photo-spin {
+  animation: photo-spin 1.4s linear infinite;
+}
+@keyframes photo-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@container (max-width:365px) {
+  .photo .photo-controls > .btn,
+  .photo .photo-controls .photo-choices {
+    width: 100%;
+  }
+  .photo .photo-controls .photo-choices .btn {
+    flex: 1;
+  }
+  .photo .photo-drop {
+    min-height: 255px;
+    padding: 22px 8px;
+  }
+  .photo .photo-drop .btn {
+    min-width: 0;
+    padding: 0 10px;
+    gap: 5px;
+  }
+  .photo .photo-view {
+    padding: 5px;
+  }
+}

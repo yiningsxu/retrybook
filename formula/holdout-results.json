@@ -1,0 +1,438 @@
+{
+  "summary": {
+    "holdout": {
+      "n": 20,
+      "before": {
+        "literal": 5,
+        "mathml": 7,
+        "medianMs": 304,
+        "p95Ms": 380
+      },
+      "after": {
+        "literal": 8,
+        "mathml": 18,
+        "medianMs": 1176,
+        "p95Ms": 1585
+      },
+      "gated": 18
+    },
+    "all": {
+      "n": 20,
+      "before": {
+        "literal": 5,
+        "mathml": 7,
+        "medianMs": 304,
+        "p95Ms": 380
+      },
+      "after": {
+        "literal": 8,
+        "mathml": 18,
+        "medianMs": 1176,
+        "p95Ms": 1585
+      },
+      "gated": 18
+    }
+  },
+  "result": [
+    {
+      "type": "holdout",
+      "i": 0,
+      "label": "加减法",
+      "truth": "38+26-14=50",
+      "imageSha256": "910fc86e3d2daab21fc3926102afc1540a132ccefd80f574eb8a55b1328ea525",
+      "before": {
+        "text": "$38+26-14=50$",
+        "ms": 286,
+        "literal": true,
+        "match": true
+      },
+      "after": {
+        "text": "$38+26-14=50$",
+        "ms": 908,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 1,
+      "label": "简单方程",
+      "truth": "4x-7=29",
+      "imageSha256": "42ac10d357bad44f953f23b2680af18c42173bfa1c61732691b2c1fe41bf21ea",
+      "before": {
+        "text": "$4x-7=29$",
+        "ms": 275,
+        "literal": true,
+        "match": true
+      },
+      "after": {
+        "text": "$4x-7=29$",
+        "ms": 1288,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 2,
+      "label": "线性函数",
+      "truth": "y=5x+2",
+      "imageSha256": "b161001a66786fdda5780571a5559b15b0ca0f80aa000d7f90624794245590b9",
+      "before": {
+        "text": "$y=5x+2$",
+        "ms": 269,
+        "literal": true,
+        "match": true
+      },
+      "after": {
+        "text": "$y=5x+2$",
+        "ms": 934,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 3,
+      "label": "含负号算式",
+      "truth": "(-3)+7=4",
+      "imageSha256": "abb8669c3c88e28d2fdc44abdc91646abbcddbe48a10bc1c7590cbd9b149b052",
+      "before": {
+        "text": "$(-3)+7=4$",
+        "ms": 273,
+        "literal": true,
+        "match": true
+      },
+      "after": {
+        "text": "$(-3)+7=4$",
+        "ms": 1176,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 4,
+      "label": "小数",
+      "truth": "1.25+3.75=5",
+      "imageSha256": "5fade9708f35ada41d9bea6c3fb2cc2c5b31f4e5d6d93b6bb0fed8c1e8f27a2c",
+      "before": {
+        "text": "$1.25+3.75=5$",
+        "ms": 279,
+        "literal": true,
+        "match": true
+      },
+      "after": {
+        "text": "$1.25+3.75=5$",
+        "ms": 1245,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 5,
+      "label": "整数乘方",
+      "truth": "2^{5}=32",
+      "imageSha256": "50a1ffa60f3609a4e3ad26b7117d0a3625d21acfac782b9eb37ea104531cec58",
+      "before": {
+        "text": "$25=32$",
+        "ms": 274,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$2^{5}=32$",
+        "ms": 972,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 6,
+      "label": "差的完全平方",
+      "truth": "(m-n)^2=m^2-2mn+n^2",
+      "imageSha256": "6ae03b645634ebff2e94be09ac77d612ced81bf5af510ab5b1a5f7f4427de02c",
+      "before": {
+        "text": "$(m-n)^{2}=m^{2}-2mn+n^{2}$",
+        "ms": 307,
+        "literal": false,
+        "match": true
+      },
+      "after": {
+        "text": "$(m-n)^{2}=m^{2}-2m n+n^{2}$",
+        "ms": 1002,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 7,
+      "label": "二次函数",
+      "truth": "y=3x^2-2x+4",
+      "imageSha256": "8c02566c54480e51029a857a5b1abb2cc8a81bc6b705f401e0038cd7b084c214",
+      "before": {
+        "text": "$y=3x^{2}-2x+4$",
+        "ms": 380,
+        "literal": false,
+        "match": true
+      },
+      "after": {
+        "text": "$y=3x^{2}-2x+4$",
+        "ms": 937,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 8,
+      "label": "分数减法",
+      "truth": "\\frac{7}{9}-\\frac{1}{3}",
+      "imageSha256": "234ca999c7572b2cbf8a5962fdfc2ff8a947ecfe88cfbb663072b90292e83168",
+      "before": {
+        "text": "7 1\n9 3",
+        "ms": 336,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\frac{7}{9}}-{\\frac{1}{3}}$",
+        "ms": 1170,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 9,
+      "label": "负分式",
+      "truth": "-\\frac{2a}{5b}",
+      "imageSha256": "8fbffd00bbe8f8079cbf85e454f03d4d83870bd72207a3271a8ab615b49043fa",
+      "before": {
+        "text": "2a\n56",
+        "ms": 318,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$-{\\frac{2a}{5b}}$",
+        "ms": 1309,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 10,
+      "label": "分式移项",
+      "truth": "\\frac{3x-2}{5}=\\frac{x+4}{3}",
+      "imageSha256": "0073ba78d5311b2795ee2457f320b76376ecd095c8851aaff59fd9d5e131ad9a",
+      "before": {
+        "text": "$3x-2c+4$\n5 3",
+        "ms": 341,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{3x-2}{5}=\\frac{x+4}{3}$",
+        "ms": 1252,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 11,
+      "label": "分式化简",
+      "truth": "\\frac{9-a^2}{a+3}",
+      "imageSha256": "580c26ba536e48b14a9491f5183f5dc9d2600b9ce61be8a45da307de8a24c7f3",
+      "before": {
+        "text": "$9-a^{2}$\n$a+3$",
+        "ms": 301,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{9-a^{2}}{a+3}$",
+        "ms": 1057,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 12,
+      "label": "平方根计算",
+      "truth": "\\sqrt{81}-\\sqrt{25}",
+      "imageSha256": "5c69aae7c064aad4aa1fd31fdd30db14bb9482b802e5e0f50ed0ff46829d5f5f",
+      "before": {
+        "text": "V81-√25",
+        "ms": 280,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\sqrt{81}}-{\\sqrt{25}}$",
+        "ms": 1176,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 13,
+      "label": "根式",
+      "truth": "\\sqrt{2a+1}",
+      "imageSha256": "1e05d16830ca3ed20b0593cb1bfaf9cfc895c6b77db9ddc322d6a2134880703b",
+      "before": {
+        "text": "√$2a+1$",
+        "ms": 282,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\sqrt{2a+1}$",
+        "ms": 1011,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 14,
+      "label": "三次根式",
+      "truth": "\\sqrt[3]{64}",
+      "imageSha256": "69a90500f7246aa2bb76f627e90b2cc4134388eec9cd7b32d33e08a466403ec6",
+      "before": {
+        "text": "/64",
+        "ms": 287,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\frac{3{\\sqrt{64}}}{\\sqrt{64}}}$",
+        "ms": 1235,
+        "literal": false,
+        "match": false
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 15,
+      "label": "分式与根式",
+      "truth": "\\frac{1+\\sqrt{5}}{2}",
+      "imageSha256": "c50ab2589093412e25ebd9d18e58901f5bda15d234038c02113039cd6cb90f37",
+      "before": {
+        "text": "$1+v5$\n2",
+        "ms": 343,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{1+{\\sqrt{5}}}{2}$",
+        "ms": 1082,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 16,
+      "label": "分式不等式",
+      "truth": "\\frac{2x-5}{4}\\geq3",
+      "imageSha256": "020dc6b67c459b20f6aa9e202afe0ea9a20108c6dad8e864f1920a7280fc2b82",
+      "before": {
+        "text": "2x-5\nM3\n4",
+        "ms": 353,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\frac{2x-5}{4}}\\geq3$",
+        "ms": 1201,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 17,
+      "label": "带下标的等式",
+      "truth": "x_1+x_2=-\\frac{b}{a}",
+      "imageSha256": "05ae7d972f7190c319a2c86514ae91fb48b9ad6beb22a3a10d463f8c814c002f",
+      "before": {
+        "text": "b\n$1+2=$\na",
+        "ms": 365,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$x_{1}+x_{2}=-{\\frac{b}{a}}$",
+        "ms": 1641,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "holdout",
+      "i": 18,
+      "label": "三角函数",
+      "truth": "\\cos 60^\\circ=\\frac{1}{2}",
+      "imageSha256": "9b4525560d75db6b430a3a3dcf056c45968e293f8b760e63696b858f68a22441",
+      "before": {
+        "text": "1\ncos 60°\n2",
+        "ms": 399,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\cos60^{\\circ}={\\frac{1}{2}}$",
+        "ms": 1585,
+        "literal": false,
+        "match": false
+      },
+      "detected": false
+    },
+    {
+      "type": "holdout",
+      "i": 19,
+      "label": "圆的面积",
+      "truth": "S=\\pi r^2",
+      "imageSha256": "1397937d3a82b17afc8fe5ae47cfb6d0906339af2ce85d0f9b7581901e1924bb",
+      "before": {
+        "text": "$S=$ πr2",
+        "ms": 310,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$S=\\pi r^{2}$",
+        "ms": 1207,
+        "literal": false,
+        "match": true
+      },
+      "detected": false
+    }
+  ]
+}

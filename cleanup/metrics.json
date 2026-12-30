@@ -1,0 +1,1814 @@
+{
+  "cleanup": {
+    "modelSHA256": "e396488615dff875476934b2d43c94ecc1d1545ad608e67be79bf8ef9d0b0087",
+    "groups": {
+      "blue": {
+        "before": {
+          "ink": 26133,
+          "restored": 0,
+          "print": 71326,
+          "printLost": 0,
+          "overlap": 206,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 26133,
+          "restored": 26113,
+          "print": 71326,
+          "printLost": 19,
+          "overlap": 206,
+          "restoredPercent": 99.92,
+          "printLostPercent": 0.027
+        },
+        "after": {
+          "ink": 26133,
+          "restored": 26084,
+          "print": 71326,
+          "printLost": 14,
+          "overlap": 206,
+          "restoredPercent": 99.81,
+          "printLostPercent": 0.02
+        }
+      },
+      "red": {
+        "before": {
+          "ink": 26141,
+          "restored": 0,
+          "print": 71967,
+          "printLost": 0,
+          "overlap": 201,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 26141,
+          "restored": 26127,
+          "print": 71967,
+          "printLost": 27,
+          "overlap": 201,
+          "restoredPercent": 99.95,
+          "printLostPercent": 0.038
+        },
+        "after": {
+          "ink": 26141,
+          "restored": 26099,
+          "print": 71967,
+          "printLost": 21,
+          "overlap": 201,
+          "restoredPercent": 99.84,
+          "printLostPercent": 0.029
+        }
+      },
+      "pencil": {
+        "before": {
+          "ink": 26112,
+          "restored": 0,
+          "print": 71956,
+          "printLost": 0,
+          "overlap": 230,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 26112,
+          "restored": 0,
+          "print": 71956,
+          "printLost": 0,
+          "overlap": 230,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "after": {
+          "ink": 26112,
+          "restored": 26069,
+          "print": 71956,
+          "printLost": 16,
+          "overlap": 230,
+          "restoredPercent": 99.84,
+          "printLostPercent": 0.022
+        }
+      },
+      "black": {
+        "before": {
+          "ink": 25784,
+          "restored": 0,
+          "print": 71313,
+          "printLost": 0,
+          "overlap": 206,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 25784,
+          "restored": 0,
+          "print": 71313,
+          "printLost": 0,
+          "overlap": 206,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "after": {
+          "ink": 25784,
+          "restored": 16567,
+          "print": 71313,
+          "printLost": 0,
+          "overlap": 206,
+          "restoredPercent": 64.25,
+          "printLostPercent": 0.0
+        }
+      },
+      "clean": {
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 71285,
+          "printLost": 0,
+          "overlap": 0,
+          "restoredPercent": null,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 71285,
+          "printLost": 0,
+          "overlap": 0,
+          "restoredPercent": null,
+          "printLostPercent": 0.0
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 71285,
+          "printLost": 0,
+          "overlap": 0,
+          "restoredPercent": null,
+          "printLostPercent": 0.0
+        }
+      },
+      "all": {
+        "before": {
+          "ink": 104170,
+          "restored": 0,
+          "print": 286562,
+          "printLost": 0,
+          "overlap": 843,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 104170,
+          "restored": 52240,
+          "print": 286562,
+          "printLost": 46,
+          "overlap": 843,
+          "restoredPercent": 50.15,
+          "printLostPercent": 0.016
+        },
+        "after": {
+          "ink": 104170,
+          "restored": 94819,
+          "print": 286562,
+          "printLost": 51,
+          "overlap": 843,
+          "restoredPercent": 91.02,
+          "printLostPercent": 0.018
+        }
+      }
+    },
+    "trials": [
+      {
+        "kind": "math-cn",
+        "inkType": "blue",
+        "timing": 0.406,
+        "before": {
+          "ink": 4616,
+          "restored": 0,
+          "print": 11735,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 167.94
+        },
+        "after": {
+          "ink": 4616,
+          "restored": 4616,
+          "print": 11735,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        },
+        "colorOnly": {
+          "ink": 4616,
+          "restored": 4616,
+          "print": 11735,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        }
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "red",
+        "timing": 0.392,
+        "before": {
+          "ink": 4549,
+          "restored": 0,
+          "print": 11858,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 146.2
+        },
+        "after": {
+          "ink": 4549,
+          "restored": 4549,
+          "print": 11858,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        },
+        "colorOnly": {
+          "ink": 4549,
+          "restored": 4549,
+          "print": 11858,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        }
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "pencil",
+        "timing": 0.397,
+        "before": {
+          "ink": 4456,
+          "restored": 0,
+          "print": 11851,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 101.13
+        },
+        "after": {
+          "ink": 4456,
+          "restored": 4456,
+          "print": 11851,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.77
+        },
+        "colorOnly": {
+          "ink": 4456,
+          "restored": 0,
+          "print": 11851,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 101.13
+        }
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "black",
+        "timing": 0.396,
+        "before": {
+          "ink": 4521,
+          "restored": 0,
+          "print": 11729,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 199.4
+        },
+        "after": {
+          "ink": 4521,
+          "restored": 4521,
+          "print": 11729,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        },
+        "colorOnly": {
+          "ink": 4521,
+          "restored": 0,
+          "print": 11729,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 199.4
+        }
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "clean",
+        "timing": 0.391,
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 11722,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 11722,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 11722,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        }
+      },
+      {
+        "kind": "formula",
+        "inkType": "blue",
+        "timing": 0.951,
+        "before": {
+          "ink": 10256,
+          "restored": 0,
+          "print": 11445,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 176.05
+        },
+        "after": {
+          "ink": 10256,
+          "restored": 10256,
+          "print": 11445,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.8
+        },
+        "colorOnly": {
+          "ink": 10256,
+          "restored": 10256,
+          "print": 11445,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.8
+        }
+      },
+      {
+        "kind": "formula",
+        "inkType": "red",
+        "timing": 0.966,
+        "before": {
+          "ink": 10244,
+          "restored": 0,
+          "print": 11525,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 150.33
+        },
+        "after": {
+          "ink": 10244,
+          "restored": 10244,
+          "print": 11525,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.8
+        },
+        "colorOnly": {
+          "ink": 10244,
+          "restored": 10244,
+          "print": 11525,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.8
+        }
+      },
+      {
+        "kind": "formula",
+        "inkType": "pencil",
+        "timing": 0.943,
+        "before": {
+          "ink": 10281,
+          "restored": 0,
+          "print": 11531,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 104.17
+        },
+        "after": {
+          "ink": 10281,
+          "restored": 10281,
+          "print": 11531,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.75
+        },
+        "colorOnly": {
+          "ink": 10281,
+          "restored": 0,
+          "print": 11531,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 104.17
+        }
+      },
+      {
+        "kind": "formula",
+        "inkType": "black",
+        "timing": 0.938,
+        "before": {
+          "ink": 9985,
+          "restored": 0,
+          "print": 11444,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 210.33
+        },
+        "after": {
+          "ink": 9985,
+          "restored": 6447,
+          "print": 11444,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 76.6
+        },
+        "colorOnly": {
+          "ink": 9985,
+          "restored": 0,
+          "print": 11444,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 210.33
+        }
+      },
+      {
+        "kind": "formula",
+        "inkType": "clean",
+        "timing": 0.927,
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 11442,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 11442,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 11442,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        }
+      },
+      {
+        "kind": "english",
+        "inkType": "blue",
+        "timing": 0.398,
+        "before": {
+          "ink": 2965,
+          "restored": 0,
+          "print": 12116,
+          "printLost": 0,
+          "overlap": 90,
+          "darkResidualMAE": 171.94
+        },
+        "after": {
+          "ink": 2965,
+          "restored": 2917,
+          "print": 12116,
+          "printLost": 14,
+          "overlap": 90,
+          "darkResidualMAE": 2.99
+        },
+        "colorOnly": {
+          "ink": 2965,
+          "restored": 2946,
+          "print": 12116,
+          "printLost": 19,
+          "overlap": 90,
+          "darkResidualMAE": 1.25
+        }
+      },
+      {
+        "kind": "english",
+        "inkType": "red",
+        "timing": 0.423,
+        "before": {
+          "ink": 2999,
+          "restored": 0,
+          "print": 12351,
+          "printLost": 0,
+          "overlap": 93,
+          "darkResidualMAE": 143.59
+        },
+        "after": {
+          "ink": 2999,
+          "restored": 2957,
+          "print": 12351,
+          "printLost": 21,
+          "overlap": 93,
+          "darkResidualMAE": 2.34
+        },
+        "colorOnly": {
+          "ink": 2999,
+          "restored": 2985,
+          "print": 12351,
+          "printLost": 27,
+          "overlap": 93,
+          "darkResidualMAE": 1.05
+        }
+      },
+      {
+        "kind": "english",
+        "inkType": "pencil",
+        "timing": 0.401,
+        "before": {
+          "ink": 2992,
+          "restored": 0,
+          "print": 12349,
+          "printLost": 0,
+          "overlap": 93,
+          "darkResidualMAE": 99.08
+        },
+        "after": {
+          "ink": 2992,
+          "restored": 2950,
+          "print": 12349,
+          "printLost": 16,
+          "overlap": 93,
+          "darkResidualMAE": 1.99
+        },
+        "colorOnly": {
+          "ink": 2992,
+          "restored": 0,
+          "print": 12349,
+          "printLost": 0,
+          "overlap": 93,
+          "darkResidualMAE": 99.08
+        }
+      },
+      {
+        "kind": "english",
+        "inkType": "black",
+        "timing": 0.413,
+        "before": {
+          "ink": 2946,
+          "restored": 0,
+          "print": 12114,
+          "printLost": 0,
+          "overlap": 90,
+          "darkResidualMAE": 204.66
+        },
+        "after": {
+          "ink": 2946,
+          "restored": 1245,
+          "print": 12114,
+          "printLost": 0,
+          "overlap": 90,
+          "darkResidualMAE": 122.81
+        },
+        "colorOnly": {
+          "ink": 2946,
+          "restored": 0,
+          "print": 12114,
+          "printLost": 0,
+          "overlap": 90,
+          "darkResidualMAE": 204.66
+        }
+      },
+      {
+        "kind": "english",
+        "inkType": "clean",
+        "timing": 0.403,
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 12102,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 12102,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 12102,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        }
+      },
+      {
+        "kind": "geometry",
+        "inkType": "blue",
+        "timing": 0.918,
+        "before": {
+          "ink": 4864,
+          "restored": 0,
+          "print": 23008,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 173.68
+        },
+        "after": {
+          "ink": 4864,
+          "restored": 4864,
+          "print": 23008,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.75
+        },
+        "colorOnly": {
+          "ink": 4864,
+          "restored": 4864,
+          "print": 23008,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.75
+        }
+      },
+      {
+        "kind": "geometry",
+        "inkType": "red",
+        "timing": 0.913,
+        "before": {
+          "ink": 4944,
+          "restored": 0,
+          "print": 23182,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 144.53
+        },
+        "after": {
+          "ink": 4944,
+          "restored": 4944,
+          "print": 23182,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.79
+        },
+        "colorOnly": {
+          "ink": 4944,
+          "restored": 4944,
+          "print": 23182,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.79
+        }
+      },
+      {
+        "kind": "geometry",
+        "inkType": "pencil",
+        "timing": 0.914,
+        "before": {
+          "ink": 4958,
+          "restored": 0,
+          "print": 23176,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 100.17
+        },
+        "after": {
+          "ink": 4958,
+          "restored": 4957,
+          "print": 23176,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.84
+        },
+        "colorOnly": {
+          "ink": 4958,
+          "restored": 0,
+          "print": 23176,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 100.17
+        }
+      },
+      {
+        "kind": "geometry",
+        "inkType": "black",
+        "timing": 0.922,
+        "before": {
+          "ink": 4948,
+          "restored": 0,
+          "print": 23004,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 206.94
+        },
+        "after": {
+          "ink": 4948,
+          "restored": 2446,
+          "print": 23004,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 106.43
+        },
+        "colorOnly": {
+          "ink": 4948,
+          "restored": 0,
+          "print": 23004,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 206.94
+        }
+      },
+      {
+        "kind": "geometry",
+        "inkType": "clean",
+        "timing": 0.883,
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 22997,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 22997,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 22997,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        }
+      },
+      {
+        "kind": "graph",
+        "inkType": "blue",
+        "timing": 0.872,
+        "before": {
+          "ink": 3432,
+          "restored": 0,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 64,
+          "darkResidualMAE": 168.66
+        },
+        "after": {
+          "ink": 3432,
+          "restored": 3431,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 64,
+          "darkResidualMAE": 0.8
+        },
+        "colorOnly": {
+          "ink": 3432,
+          "restored": 3431,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 64,
+          "darkResidualMAE": 0.8
+        }
+      },
+      {
+        "kind": "graph",
+        "inkType": "red",
+        "timing": 0.842,
+        "before": {
+          "ink": 3405,
+          "restored": 0,
+          "print": 13051,
+          "printLost": 0,
+          "overlap": 56,
+          "darkResidualMAE": 145.88
+        },
+        "after": {
+          "ink": 3405,
+          "restored": 3405,
+          "print": 13051,
+          "printLost": 0,
+          "overlap": 56,
+          "darkResidualMAE": 0.76
+        },
+        "colorOnly": {
+          "ink": 3405,
+          "restored": 3405,
+          "print": 13051,
+          "printLost": 0,
+          "overlap": 56,
+          "darkResidualMAE": 0.76
+        }
+      },
+      {
+        "kind": "graph",
+        "inkType": "pencil",
+        "timing": 0.829,
+        "before": {
+          "ink": 3425,
+          "restored": 0,
+          "print": 13049,
+          "printLost": 0,
+          "overlap": 85,
+          "darkResidualMAE": 100.8
+        },
+        "after": {
+          "ink": 3425,
+          "restored": 3425,
+          "print": 13049,
+          "printLost": 0,
+          "overlap": 85,
+          "darkResidualMAE": 0.78
+        },
+        "colorOnly": {
+          "ink": 3425,
+          "restored": 0,
+          "print": 13049,
+          "printLost": 0,
+          "overlap": 85,
+          "darkResidualMAE": 100.8
+        }
+      },
+      {
+        "kind": "graph",
+        "inkType": "black",
+        "timing": 0.856,
+        "before": {
+          "ink": 3384,
+          "restored": 0,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 64,
+          "darkResidualMAE": 201.26
+        },
+        "after": {
+          "ink": 3384,
+          "restored": 1908,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 64,
+          "darkResidualMAE": 90.72
+        },
+        "colorOnly": {
+          "ink": 3384,
+          "restored": 0,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 64,
+          "darkResidualMAE": 201.26
+        }
+      },
+      {
+        "kind": "graph",
+        "inkType": "clean",
+        "timing": 0.816,
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        }
+      }
+    ]
+  },
+  "cleanup-stress": {
+    "modelSHA256": "e396488615dff875476934b2d43c94ecc1d1545ad608e67be79bf8ef9d0b0087",
+    "groups": {
+      "blue": {
+        "before": {
+          "ink": 13000,
+          "restored": 0,
+          "print": 33572,
+          "printLost": 0,
+          "overlap": 123,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 13000,
+          "restored": 12926,
+          "print": 33572,
+          "printLost": 35,
+          "overlap": 123,
+          "restoredPercent": 99.43,
+          "printLostPercent": 0.104
+        },
+        "after": {
+          "ink": 13000,
+          "restored": 12926,
+          "print": 33572,
+          "printLost": 40,
+          "overlap": 123,
+          "restoredPercent": 99.43,
+          "printLostPercent": 0.119
+        }
+      },
+      "red": {
+        "before": {
+          "ink": 12991,
+          "restored": 0,
+          "print": 34920,
+          "printLost": 0,
+          "overlap": 127,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 12991,
+          "restored": 12930,
+          "print": 34920,
+          "printLost": 72,
+          "overlap": 127,
+          "restoredPercent": 99.53,
+          "printLostPercent": 0.206
+        },
+        "after": {
+          "ink": 12991,
+          "restored": 12930,
+          "print": 34920,
+          "printLost": 77,
+          "overlap": 127,
+          "restoredPercent": 99.53,
+          "printLostPercent": 0.221
+        }
+      },
+      "pencil": {
+        "before": {
+          "ink": 13053,
+          "restored": 0,
+          "print": 34940,
+          "printLost": 0,
+          "overlap": 112,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 13053,
+          "restored": 0,
+          "print": 34940,
+          "printLost": 0,
+          "overlap": 112,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "after": {
+          "ink": 13053,
+          "restored": 12989,
+          "print": 34940,
+          "printLost": 54,
+          "overlap": 112,
+          "restoredPercent": 99.51,
+          "printLostPercent": 0.155
+        }
+      },
+      "black": {
+        "before": {
+          "ink": 12918,
+          "restored": 0,
+          "print": 33589,
+          "printLost": 0,
+          "overlap": 110,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 12918,
+          "restored": 0,
+          "print": 33589,
+          "printLost": 0,
+          "overlap": 110,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "after": {
+          "ink": 12918,
+          "restored": 7286,
+          "print": 33589,
+          "printLost": 36,
+          "overlap": 110,
+          "restoredPercent": 56.4,
+          "printLostPercent": 0.107
+        }
+      },
+      "clean": {
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 33594,
+          "printLost": 0,
+          "overlap": 0,
+          "restoredPercent": null,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 33594,
+          "printLost": 0,
+          "overlap": 0,
+          "restoredPercent": null,
+          "printLostPercent": 0.0
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 33594,
+          "printLost": 0,
+          "overlap": 0,
+          "restoredPercent": null,
+          "printLostPercent": 0.0
+        }
+      },
+      "all": {
+        "before": {
+          "ink": 51962,
+          "restored": 0,
+          "print": 137021,
+          "printLost": 0,
+          "overlap": 472,
+          "restoredPercent": 0.0,
+          "printLostPercent": 0.0
+        },
+        "colorOnly": {
+          "ink": 51962,
+          "restored": 25856,
+          "print": 137021,
+          "printLost": 107,
+          "overlap": 472,
+          "restoredPercent": 49.76,
+          "printLostPercent": 0.078
+        },
+        "after": {
+          "ink": 51962,
+          "restored": 46131,
+          "print": 137021,
+          "printLost": 207,
+          "overlap": 472,
+          "restoredPercent": 88.78,
+          "printLostPercent": 0.151
+        }
+      }
+    },
+    "trials": [
+      {
+        "kind": "math-cn",
+        "inkType": "blue",
+        "timing": 0.406,
+        "before": {
+          "ink": 2268,
+          "restored": 0,
+          "print": 5482,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 148.6
+        },
+        "after": {
+          "ink": 2268,
+          "restored": 2268,
+          "print": 5482,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.42
+        },
+        "colorOnly": {
+          "ink": 2268,
+          "restored": 2268,
+          "print": 5482,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.42
+        }
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "red",
+        "timing": 0.391,
+        "before": {
+          "ink": 2244,
+          "restored": 0,
+          "print": 5749,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 128.7
+        },
+        "after": {
+          "ink": 2244,
+          "restored": 2244,
+          "print": 5749,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.43
+        },
+        "colorOnly": {
+          "ink": 2244,
+          "restored": 2244,
+          "print": 5749,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.43
+        }
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "pencil",
+        "timing": 0.392,
+        "before": {
+          "ink": 2291,
+          "restored": 0,
+          "print": 5752,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 89.14
+        },
+        "after": {
+          "ink": 2291,
+          "restored": 2291,
+          "print": 5752,
+          "printLost": 9,
+          "overlap": 0,
+          "darkResidualMAE": 0.46
+        },
+        "colorOnly": {
+          "ink": 2291,
+          "restored": 0,
+          "print": 5752,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 89.14
+        }
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "black",
+        "timing": 0.404,
+        "before": {
+          "ink": 2262,
+          "restored": 0,
+          "print": 5485,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 176.66
+        },
+        "after": {
+          "ink": 2262,
+          "restored": 2262,
+          "print": 5485,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.41
+        },
+        "colorOnly": {
+          "ink": 2262,
+          "restored": 0,
+          "print": 5485,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 176.66
+        }
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "clean",
+        "timing": 0.389,
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5484,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5484,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5484,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        }
+      },
+      {
+        "kind": "formula",
+        "inkType": "blue",
+        "timing": 0.585,
+        "before": {
+          "ink": 5107,
+          "restored": 0,
+          "print": 5564,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 155.52
+        },
+        "after": {
+          "ink": 5107,
+          "restored": 5107,
+          "print": 5564,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.49
+        },
+        "colorOnly": {
+          "ink": 5107,
+          "restored": 5107,
+          "print": 5564,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.49
+        }
+      },
+      {
+        "kind": "formula",
+        "inkType": "red",
+        "timing": 0.57,
+        "before": {
+          "ink": 5091,
+          "restored": 0,
+          "print": 5757,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 132.95
+        },
+        "after": {
+          "ink": 5091,
+          "restored": 5091,
+          "print": 5757,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.49
+        },
+        "colorOnly": {
+          "ink": 5091,
+          "restored": 5091,
+          "print": 5757,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.49
+        }
+      },
+      {
+        "kind": "formula",
+        "inkType": "pencil",
+        "timing": 0.57,
+        "before": {
+          "ink": 5077,
+          "restored": 0,
+          "print": 5764,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 92.24
+        },
+        "after": {
+          "ink": 5077,
+          "restored": 5077,
+          "print": 5764,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.6
+        },
+        "colorOnly": {
+          "ink": 5077,
+          "restored": 0,
+          "print": 5764,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 92.24
+        }
+      },
+      {
+        "kind": "formula",
+        "inkType": "black",
+        "timing": 0.574,
+        "before": {
+          "ink": 5004,
+          "restored": 0,
+          "print": 5574,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 184.2
+        },
+        "after": {
+          "ink": 5004,
+          "restored": 2179,
+          "print": 5574,
+          "printLost": 31,
+          "overlap": 0,
+          "darkResidualMAE": 106.25
+        },
+        "colorOnly": {
+          "ink": 5004,
+          "restored": 0,
+          "print": 5574,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 184.2
+        }
+      },
+      {
+        "kind": "formula",
+        "inkType": "clean",
+        "timing": 0.557,
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5568,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5568,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5568,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        }
+      },
+      {
+        "kind": "english",
+        "inkType": "blue",
+        "timing": 0.383,
+        "before": {
+          "ink": 1444,
+          "restored": 0,
+          "print": 5688,
+          "printLost": 0,
+          "overlap": 48,
+          "darkResidualMAE": 146.84
+        },
+        "after": {
+          "ink": 1444,
+          "restored": 1407,
+          "print": 5688,
+          "printLost": 23,
+          "overlap": 48,
+          "darkResidualMAE": 1.82
+        },
+        "colorOnly": {
+          "ink": 1444,
+          "restored": 1407,
+          "print": 5688,
+          "printLost": 23,
+          "overlap": 48,
+          "darkResidualMAE": 1.82
+        }
+      },
+      {
+        "kind": "english",
+        "inkType": "red",
+        "timing": 0.385,
+        "before": {
+          "ink": 1446,
+          "restored": 0,
+          "print": 6019,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 122.02
+        },
+        "after": {
+          "ink": 1446,
+          "restored": 1421,
+          "print": 6019,
+          "printLost": 50,
+          "overlap": 52,
+          "darkResidualMAE": 1.33
+        },
+        "colorOnly": {
+          "ink": 1446,
+          "restored": 1421,
+          "print": 6019,
+          "printLost": 50,
+          "overlap": 52,
+          "darkResidualMAE": 1.33
+        }
+      },
+      {
+        "kind": "english",
+        "inkType": "pencil",
+        "timing": 0.385,
+        "before": {
+          "ink": 1453,
+          "restored": 0,
+          "print": 6018,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 85.21
+        },
+        "after": {
+          "ink": 1453,
+          "restored": 1419,
+          "print": 6018,
+          "printLost": 26,
+          "overlap": 52,
+          "darkResidualMAE": 1.7
+        },
+        "colorOnly": {
+          "ink": 1453,
+          "restored": 0,
+          "print": 6018,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 85.21
+        }
+      },
+      {
+        "kind": "english",
+        "inkType": "black",
+        "timing": 0.378,
+        "before": {
+          "ink": 1461,
+          "restored": 0,
+          "print": 5687,
+          "printLost": 0,
+          "overlap": 48,
+          "darkResidualMAE": 175.16
+        },
+        "after": {
+          "ink": 1461,
+          "restored": 635,
+          "print": 5687,
+          "printLost": 0,
+          "overlap": 48,
+          "darkResidualMAE": 102.35
+        },
+        "colorOnly": {
+          "ink": 1461,
+          "restored": 0,
+          "print": 5687,
+          "printLost": 0,
+          "overlap": 48,
+          "darkResidualMAE": 175.16
+        }
+      },
+      {
+        "kind": "english",
+        "inkType": "clean",
+        "timing": 0.376,
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5692,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5692,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5692,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        }
+      },
+      {
+        "kind": "geometry",
+        "inkType": "blue",
+        "timing": 0.849,
+        "before": {
+          "ink": 2449,
+          "restored": 0,
+          "print": 10869,
+          "printLost": 0,
+          "overlap": 30,
+          "darkResidualMAE": 148.77
+        },
+        "after": {
+          "ink": 2449,
+          "restored": 2433,
+          "print": 10869,
+          "printLost": 9,
+          "overlap": 30,
+          "darkResidualMAE": 0.76
+        },
+        "colorOnly": {
+          "ink": 2449,
+          "restored": 2433,
+          "print": 10869,
+          "printLost": 4,
+          "overlap": 30,
+          "darkResidualMAE": 0.76
+        }
+      },
+      {
+        "kind": "geometry",
+        "inkType": "red",
+        "timing": 0.862,
+        "before": {
+          "ink": 2482,
+          "restored": 0,
+          "print": 11236,
+          "printLost": 0,
+          "overlap": 31,
+          "darkResidualMAE": 123.95
+        },
+        "after": {
+          "ink": 2482,
+          "restored": 2469,
+          "print": 11236,
+          "printLost": 13,
+          "overlap": 31,
+          "darkResidualMAE": 0.64
+        },
+        "colorOnly": {
+          "ink": 2482,
+          "restored": 2469,
+          "print": 11236,
+          "printLost": 8,
+          "overlap": 31,
+          "darkResidualMAE": 0.64
+        }
+      },
+      {
+        "kind": "geometry",
+        "inkType": "pencil",
+        "timing": 0.872,
+        "before": {
+          "ink": 2476,
+          "restored": 0,
+          "print": 11241,
+          "printLost": 0,
+          "overlap": 31,
+          "darkResidualMAE": 85.9
+        },
+        "after": {
+          "ink": 2476,
+          "restored": 2464,
+          "print": 11241,
+          "printLost": 10,
+          "overlap": 31,
+          "darkResidualMAE": 0.62
+        },
+        "colorOnly": {
+          "ink": 2476,
+          "restored": 0,
+          "print": 11241,
+          "printLost": 0,
+          "overlap": 31,
+          "darkResidualMAE": 85.9
+        }
+      },
+      {
+        "kind": "geometry",
+        "inkType": "black",
+        "timing": 0.957,
+        "before": {
+          "ink": 2449,
+          "restored": 0,
+          "print": 10870,
+          "printLost": 0,
+          "overlap": 29,
+          "darkResidualMAE": 176.84
+        },
+        "after": {
+          "ink": 2449,
+          "restored": 1214,
+          "print": 10870,
+          "printLost": 5,
+          "overlap": 29,
+          "darkResidualMAE": 89.25
+        },
+        "colorOnly": {
+          "ink": 2449,
+          "restored": 0,
+          "print": 10870,
+          "printLost": 0,
+          "overlap": 29,
+          "darkResidualMAE": 176.84
+        }
+      },
+      {
+        "kind": "geometry",
+        "inkType": "clean",
+        "timing": 0.843,
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 10877,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 10877,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 10877,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        }
+      },
+      {
+        "kind": "graph",
+        "inkType": "blue",
+        "timing": 0.773,
+        "before": {
+          "ink": 1732,
+          "restored": 0,
+          "print": 5969,
+          "printLost": 0,
+          "overlap": 45,
+          "darkResidualMAE": 145.02
+        },
+        "after": {
+          "ink": 1732,
+          "restored": 1711,
+          "print": 5969,
+          "printLost": 8,
+          "overlap": 45,
+          "darkResidualMAE": 0.85
+        },
+        "colorOnly": {
+          "ink": 1732,
+          "restored": 1711,
+          "print": 5969,
+          "printLost": 8,
+          "overlap": 45,
+          "darkResidualMAE": 0.85
+        }
+      },
+      {
+        "kind": "graph",
+        "inkType": "red",
+        "timing": 0.763,
+        "before": {
+          "ink": 1728,
+          "restored": 0,
+          "print": 6159,
+          "printLost": 0,
+          "overlap": 44,
+          "darkResidualMAE": 125.33
+        },
+        "after": {
+          "ink": 1728,
+          "restored": 1705,
+          "print": 6159,
+          "printLost": 14,
+          "overlap": 44,
+          "darkResidualMAE": 0.85
+        },
+        "colorOnly": {
+          "ink": 1728,
+          "restored": 1705,
+          "print": 6159,
+          "printLost": 14,
+          "overlap": 44,
+          "darkResidualMAE": 0.85
+        }
+      },
+      {
+        "kind": "graph",
+        "inkType": "pencil",
+        "timing": 0.765,
+        "before": {
+          "ink": 1756,
+          "restored": 0,
+          "print": 6165,
+          "printLost": 0,
+          "overlap": 29,
+          "darkResidualMAE": 86.2
+        },
+        "after": {
+          "ink": 1756,
+          "restored": 1738,
+          "print": 6165,
+          "printLost": 9,
+          "overlap": 29,
+          "darkResidualMAE": 0.76
+        },
+        "colorOnly": {
+          "ink": 1756,
+          "restored": 0,
+          "print": 6165,
+          "printLost": 0,
+          "overlap": 29,
+          "darkResidualMAE": 86.2
+        }
+      },
+      {
+        "kind": "graph",
+        "inkType": "black",
+        "timing": 0.859,
+        "before": {
+          "ink": 1742,
+          "restored": 0,
+          "print": 5973,
+          "printLost": 0,
+          "overlap": 33,
+          "darkResidualMAE": 172.78
+        },
+        "after": {
+          "ink": 1742,
+          "restored": 996,
+          "print": 5973,
+          "printLost": 0,
+          "overlap": 33,
+          "darkResidualMAE": 78.68
+        },
+        "colorOnly": {
+          "ink": 1742,
+          "restored": 0,
+          "print": 5973,
+          "printLost": 0,
+          "overlap": 33,
+          "darkResidualMAE": 172.78
+        }
+      },
+      {
+        "kind": "graph",
+        "inkType": "clean",
+        "timing": 0.762,
+        "before": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5973,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "after": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5973,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "colorOnly": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5973,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        }
+      }
+    ]
+  }
+}

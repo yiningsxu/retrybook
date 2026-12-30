@@ -1,0 +1,191 @@
+{
+  "counts": {
+    "total": 20,
+    "offered": 11,
+    "offeredCorrect": 10,
+    "matchIfAccepted": 17,
+    "correctLost": 0
+  },
+  "records": [
+    {
+      "i": 0,
+      "truth": "38+26-14=50",
+      "raw": "$38+26-14=50$",
+      "after": "$38+26-14=50$",
+      "match": true,
+      "offered": false,
+      "ms": 1172
+    },
+    {
+      "i": 1,
+      "truth": "4x-7=29",
+      "raw": "$4x-7=29$",
+      "after": "$4x-7=29$",
+      "match": true,
+      "offered": false,
+      "ms": 1540
+    },
+    {
+      "i": 2,
+      "truth": "y=5x+2",
+      "raw": "$y=5x+2$",
+      "after": "$y=5x+2$",
+      "match": true,
+      "offered": false,
+      "ms": 1214
+    },
+    {
+      "i": 3,
+      "truth": "(-3)+7=4",
+      "raw": "$(-3)+7=4$",
+      "after": "$(-3)+7=4$",
+      "match": true,
+      "offered": false,
+      "ms": 1440
+    },
+    {
+      "i": 4,
+      "truth": "1.25+3.75=5",
+      "raw": "$1.25+3.75=5$",
+      "after": "$1.25+3.75=5$",
+      "match": true,
+      "offered": false,
+      "ms": 1521
+    },
+    {
+      "i": 5,
+      "truth": "2^{5}=32",
+      "raw": "$25=32$",
+      "after": "$2^{5}=32$",
+      "match": true,
+      "offered": true,
+      "ms": 1200
+    },
+    {
+      "i": 6,
+      "truth": "(m-n)^2=m^2-2mn+n^2",
+      "raw": "$(m-n)^{2}=m^{2}-2mn+n^{2}$",
+      "after": "$(m-n)^{2}=m^{2}-2mn+n^{2}$",
+      "match": true,
+      "offered": false,
+      "ms": 1265
+    },
+    {
+      "i": 7,
+      "truth": "y=3x^2-2x+4",
+      "raw": "$y=3x^{2}-2x+4$",
+      "after": "$y=3x^{2}-2x+4$",
+      "match": true,
+      "offered": false,
+      "ms": 1176
+    },
+    {
+      "i": 8,
+      "truth": "\\frac{7}{9}-\\frac{1}{3}",
+      "raw": "7 1\n9 3",
+      "after": "${\\frac{7}{9}}-{\\frac{1}{3}}$",
+      "match": true,
+      "offered": true,
+      "ms": 1388
+    },
+    {
+      "i": 9,
+      "truth": "-\\frac{2a}{5b}",
+      "raw": "2a\n56",
+      "after": "$-{\\frac{2a}{5b}}$",
+      "match": true,
+      "offered": true,
+      "ms": 1564
+    },
+    {
+      "i": 10,
+      "truth": "\\frac{3x-2}{5}=\\frac{x+4}{3}",
+      "raw": "$3x-2c+4$\n5 3",
+      "after": "$\\frac{3x-2}{5}=\\frac{x+4}{3}$",
+      "match": true,
+      "offered": true,
+      "ms": 1453
+    },
+    {
+      "i": 11,
+      "truth": "\\frac{9-a^2}{a+3}",
+      "raw": "$9-a^{2}$\n$a+3$",
+      "after": "$\\frac{9-a^{2}}{a+3}$",
+      "match": true,
+      "offered": true,
+      "ms": 1290
+    },
+    {
+      "i": 12,
+      "truth": "\\sqrt{81}-\\sqrt{25}",
+      "raw": "V81-√25",
+      "after": "${\\sqrt{81}}-{\\sqrt{25}}$",
+      "match": true,
+      "offered": true,
+      "ms": 1378
+    },
+    {
+      "i": 13,
+      "truth": "\\sqrt{2a+1}",
+      "raw": "√$2a+1$",
+      "after": "$\\sqrt{2a+1}$",
+      "match": true,
+      "offered": true,
+      "ms": 1185
+    },
+    {
+      "i": 14,
+      "truth": "\\sqrt[3]{64}",
+      "raw": "/64",
+      "after": "${\\frac{3{\\sqrt{64}}}{\\sqrt{64}}}$",
+      "match": false,
+      "offered": true,
+      "ms": 1373
+    },
+    {
+      "i": 15,
+      "truth": "\\frac{1+\\sqrt{5}}{2}",
+      "raw": "$1+v5$\n2",
+      "after": "$\\frac{1+{\\sqrt{5}}}{2}$",
+      "match": true,
+      "offered": true,
+      "ms": 1280
+    },
+    {
+      "i": 16,
+      "truth": "\\frac{2x-5}{4}\\geq3",
+      "raw": "2x-5\nM3\n4",
+      "after": "${\\frac{2x-5}{4}}\\geq3$",
+      "match": true,
+      "offered": true,
+      "ms": 1354
+    },
+    {
+      "i": 17,
+      "truth": "x_1+x_2=-\\frac{b}{a}",
+      "raw": "b\n$1+2=$\na",
+      "after": "$x_{1}+x_{2}=-{\\frac{b}{a}}$",
+      "match": true,
+      "offered": true,
+      "ms": 1694
+    },
+    {
+      "i": 18,
+      "truth": "\\cos 60^\\circ=\\frac{1}{2}",
+      "raw": "1\ncos 60°\n2",
+      "after": "1\ncos 60°\n2",
+      "match": false,
+      "offered": false,
+      "ms": 323
+    },
+    {
+      "i": 19,
+      "truth": "S=\\pi r^2",
+      "raw": "$S=$ πr2",
+      "after": "$S=$ πr2",
+      "match": false,
+      "offered": false,
+      "ms": 282
+    }
+  ]
+}

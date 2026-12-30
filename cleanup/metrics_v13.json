@@ -1,0 +1,1581 @@
+{
+  "sha256": {
+    "model": "e396488615dff875476934b2d43c94ecc1d1545ad608e67be79bf8ef9d0b0087",
+    "v12": "7610eb05a3367ab5d48126a7a4c3d92d32dcd217b05d072180de55b8ee129d5c",
+    "v13": "eeaf1f71ada6c8b2c957d6fa2b840ba28ddd494dc172ce541511bdf5ca76bb60"
+  },
+  "standard": {
+    "summary": {
+      "black": {
+        "v12": {
+          "ink": 25784,
+          "restored": 16567,
+          "print": 71313,
+          "printLost": 0,
+          "overlap": 206,
+          "restoredPercent": 64.25,
+          "printLostPercent": 0.0,
+          "medianMs": 2481.6,
+          "n": 5,
+          "restoredAtLeast95": 1
+        },
+        "v13": {
+          "ink": 25784,
+          "restored": 25153,
+          "print": 71313,
+          "printLost": 9,
+          "overlap": 206,
+          "restoredPercent": 97.55,
+          "printLostPercent": 0.013,
+          "medianMs": 5499.2,
+          "n": 5,
+          "restoredAtLeast95": 3
+        }
+      },
+      "blue": {
+        "v12": {
+          "ink": 26133,
+          "restored": 26084,
+          "print": 71326,
+          "printLost": 14,
+          "overlap": 206,
+          "restoredPercent": 99.81,
+          "printLostPercent": 0.02,
+          "medianMs": 3511.4,
+          "n": 5,
+          "restoredAtLeast95": 5
+        },
+        "v13": {
+          "ink": 26133,
+          "restored": 26084,
+          "print": 71326,
+          "printLost": 14,
+          "overlap": 206,
+          "restoredPercent": 99.81,
+          "printLostPercent": 0.02,
+          "medianMs": 4902.1,
+          "n": 5,
+          "restoredAtLeast95": 5
+        }
+      },
+      "red": {
+        "v12": {
+          "ink": 26141,
+          "restored": 26099,
+          "print": 71967,
+          "printLost": 21,
+          "overlap": 201,
+          "restoredPercent": 99.84,
+          "printLostPercent": 0.029,
+          "medianMs": 1968.8,
+          "n": 5,
+          "restoredAtLeast95": 5
+        },
+        "v13": {
+          "ink": 26141,
+          "restored": 26099,
+          "print": 71967,
+          "printLost": 21,
+          "overlap": 201,
+          "restoredPercent": 99.84,
+          "printLostPercent": 0.029,
+          "medianMs": 3354.2,
+          "n": 5,
+          "restoredAtLeast95": 5
+        }
+      },
+      "pencil": {
+        "v12": {
+          "ink": 26112,
+          "restored": 26069,
+          "print": 71956,
+          "printLost": 16,
+          "overlap": 230,
+          "restoredPercent": 99.84,
+          "printLostPercent": 0.022,
+          "medianMs": 1543.7,
+          "n": 5,
+          "restoredAtLeast95": 5
+        },
+        "v13": {
+          "ink": 26112,
+          "restored": 26069,
+          "print": 71956,
+          "printLost": 16,
+          "overlap": 230,
+          "restoredPercent": 99.84,
+          "printLostPercent": 0.022,
+          "medianMs": 2613.9,
+          "n": 5,
+          "restoredAtLeast95": 5
+        }
+      },
+      "clean": {
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 71285,
+          "printLost": 0,
+          "overlap": 0,
+          "restoredPercent": null,
+          "printLostPercent": 0.0,
+          "medianMs": 1691.9,
+          "n": 5,
+          "restoredAtLeast95": 0
+        },
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 71285,
+          "printLost": 0,
+          "overlap": 0,
+          "restoredPercent": null,
+          "printLostPercent": 0.0,
+          "medianMs": 4987.6,
+          "n": 5,
+          "restoredAtLeast95": 0
+        }
+      },
+      "all": {
+        "v12": {
+          "ink": 104170,
+          "restored": 94819,
+          "print": 286562,
+          "printLost": 51,
+          "overlap": 843,
+          "restoredPercent": 91.02,
+          "printLostPercent": 0.018,
+          "medianMs": 2065.65,
+          "n": 20,
+          "restoredAtLeast95": 16
+        },
+        "v13": {
+          "ink": 104170,
+          "restored": 103405,
+          "print": 286562,
+          "printLost": 60,
+          "overlap": 843,
+          "restoredPercent": 99.27,
+          "printLostPercent": 0.021,
+          "medianMs": 3740.3,
+          "n": 20,
+          "restoredAtLeast95": 18
+        }
+      }
+    },
+    "trials": [
+      {
+        "kind": "math-cn",
+        "inkType": "black",
+        "seed": 1003,
+        "sha256": "d0ab40e9964ca6c556b47886d1680c07760364a349ba8a755966189c7ee25bff",
+        "v12_ms": 1108.9,
+        "v12": {
+          "ink": 4521,
+          "restored": 4521,
+          "print": 11729,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        },
+        "v13_ms": 2233.1,
+        "v13": {
+          "ink": 4521,
+          "restored": 4521,
+          "print": 11729,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "formula",
+        "inkType": "black",
+        "seed": 1014,
+        "sha256": "772c84631418daf52a3706db002c32ff4f46ccf2228eb5bb144eaea5e663a500",
+        "v12_ms": 2481.6,
+        "v12": {
+          "ink": 9985,
+          "restored": 6447,
+          "print": 11444,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 76.6
+        },
+        "v13_ms": 6445.1,
+        "v13": {
+          "ink": 9985,
+          "restored": 9985,
+          "print": 11444,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.8
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "english",
+        "inkType": "black",
+        "seed": 1025,
+        "sha256": "dd1ec602d029a67541aad4dadc69cf79e0f22490fded031480ad17b6562be764",
+        "v12_ms": 1950.0,
+        "v12": {
+          "ink": 2946,
+          "restored": 1245,
+          "print": 12114,
+          "printLost": 0,
+          "overlap": 90,
+          "darkResidualMAE": 122.81
+        },
+        "v13_ms": 3823.5,
+        "v13": {
+          "ink": 2946,
+          "restored": 2582,
+          "print": 12114,
+          "printLost": 9,
+          "overlap": 90,
+          "darkResidualMAE": 27.07
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "geometry",
+        "inkType": "black",
+        "seed": 1036,
+        "sha256": "a97955bd6ea9fb31e10d50dfc9dafda0930eaf465005c527b1a1c1c78e578633",
+        "v12_ms": 3943.7,
+        "v12": {
+          "ink": 4948,
+          "restored": 2446,
+          "print": 23004,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 106.43
+        },
+        "v13_ms": 5499.2,
+        "v13": {
+          "ink": 4948,
+          "restored": 4877,
+          "print": 23004,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 3.83
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "graph",
+        "inkType": "black",
+        "seed": 1047,
+        "sha256": "18b3d7ced3b0d46813c3e52ea9df3da568a5868bf0c32ab310373bd9e509905f",
+        "v12_ms": 4011.1,
+        "v12": {
+          "ink": 3384,
+          "restored": 1908,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 64,
+          "darkResidualMAE": 90.72
+        },
+        "v13_ms": 8154.1,
+        "v13": {
+          "ink": 3384,
+          "restored": 3188,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 64,
+          "darkResidualMAE": 12.79
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "blue",
+        "seed": 1000,
+        "sha256": "01619a421e5e331894c6afb65cbb870095ad3483030c56aec6964732f915e4bf",
+        "v12_ms": 2162.5,
+        "v12": {
+          "ink": 4616,
+          "restored": 4616,
+          "print": 11735,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        },
+        "v13_ms": 4902.1,
+        "v13": {
+          "ink": 4616,
+          "restored": 4616,
+          "print": 11735,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "formula",
+        "inkType": "blue",
+        "seed": 1011,
+        "sha256": "28dc1b76a5f5bc2b111d9c8d017e20156458dc317c440a9d116c7bc05c79834b",
+        "v12_ms": 5185.9,
+        "v12": {
+          "ink": 10256,
+          "restored": 10256,
+          "print": 11445,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.8
+        },
+        "v13_ms": 9472.6,
+        "v13": {
+          "ink": 10256,
+          "restored": 10256,
+          "print": 11445,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.8
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "english",
+        "inkType": "blue",
+        "seed": 1022,
+        "sha256": "7adfb97f409731399ef2822eeffe52a624fe20ed7dcd5f9c2e1948cbbbc873fb",
+        "v12_ms": 1785.9,
+        "v12": {
+          "ink": 2965,
+          "restored": 2917,
+          "print": 12116,
+          "printLost": 14,
+          "overlap": 90,
+          "darkResidualMAE": 2.99
+        },
+        "v13_ms": 2845.0,
+        "v13": {
+          "ink": 2965,
+          "restored": 2917,
+          "print": 12116,
+          "printLost": 14,
+          "overlap": 90,
+          "darkResidualMAE": 2.99
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "geometry",
+        "inkType": "blue",
+        "seed": 1033,
+        "sha256": "771323d9095abbf833c7395f9fafe16dce53edfeb0af8f58b33bcc6f13c043a0",
+        "v12_ms": 3896.7,
+        "v12": {
+          "ink": 4864,
+          "restored": 4864,
+          "print": 23008,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.75
+        },
+        "v13_ms": 6881.0,
+        "v13": {
+          "ink": 4864,
+          "restored": 4864,
+          "print": 23008,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.75
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "graph",
+        "inkType": "blue",
+        "seed": 1044,
+        "sha256": "c98a6f4ced2fea805b80d684bf4ed2fffaae6c494731407382da37dc6938f0e7",
+        "v12_ms": 3511.4,
+        "v12": {
+          "ink": 3432,
+          "restored": 3431,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 64,
+          "darkResidualMAE": 0.8
+        },
+        "v13_ms": 4484.4,
+        "v13": {
+          "ink": 3432,
+          "restored": 3431,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 64,
+          "darkResidualMAE": 0.8
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "red",
+        "seed": 1001,
+        "sha256": "0a9444cfd59942a450575e31cf359739a7f70ae13763f6ff6019eaba71c6c66f",
+        "v12_ms": 1538.7,
+        "v12": {
+          "ink": 4549,
+          "restored": 4549,
+          "print": 11858,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        },
+        "v13_ms": 2676.2,
+        "v13": {
+          "ink": 4549,
+          "restored": 4549,
+          "print": 11858,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.76
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "formula",
+        "inkType": "red",
+        "seed": 1012,
+        "sha256": "6bdafcc13f207b983c37df8646cc83d2a8506fc6f3b39dd3c0bbae418b480d8e",
+        "v12_ms": 3494.4,
+        "v12": {
+          "ink": 10244,
+          "restored": 10244,
+          "print": 11525,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.8
+        },
+        "v13_ms": 4850.4,
+        "v13": {
+          "ink": 10244,
+          "restored": 10244,
+          "print": 11525,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.8
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "english",
+        "inkType": "red",
+        "seed": 1023,
+        "sha256": "ac3b6b38b43a6ba43f45a82cb068065583d6c683266145103043e17be038f9e4",
+        "v12_ms": 923.2,
+        "v12": {
+          "ink": 2999,
+          "restored": 2957,
+          "print": 12351,
+          "printLost": 21,
+          "overlap": 93,
+          "darkResidualMAE": 2.34
+        },
+        "v13_ms": 1527.1,
+        "v13": {
+          "ink": 2999,
+          "restored": 2957,
+          "print": 12351,
+          "printLost": 21,
+          "overlap": 93,
+          "darkResidualMAE": 2.34
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "geometry",
+        "inkType": "red",
+        "seed": 1034,
+        "sha256": "3959445c9c300ae351e0f92e3c3e1d5954ee56b16aed0a479fd14d4850c8031b",
+        "v12_ms": 1968.8,
+        "v12": {
+          "ink": 4944,
+          "restored": 4944,
+          "print": 23182,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.79
+        },
+        "v13_ms": 3354.2,
+        "v13": {
+          "ink": 4944,
+          "restored": 4944,
+          "print": 23182,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.79
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "graph",
+        "inkType": "red",
+        "seed": 1045,
+        "sha256": "d48b74232948065280b171c343c466c23e014e9556fbdd4b0a43f37c344fa9ea",
+        "v12_ms": 2287.3,
+        "v12": {
+          "ink": 3405,
+          "restored": 3405,
+          "print": 13051,
+          "printLost": 0,
+          "overlap": 56,
+          "darkResidualMAE": 0.76
+        },
+        "v13_ms": 3657.1,
+        "v13": {
+          "ink": 3405,
+          "restored": 3405,
+          "print": 13051,
+          "printLost": 0,
+          "overlap": 56,
+          "darkResidualMAE": 0.76
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "pencil",
+        "seed": 1002,
+        "sha256": "e6b19ea2a3b916250c8a2c4db9ff2e4ae6d0feefd97015495f8fd3abf935f61c",
+        "v12_ms": 1543.7,
+        "v12": {
+          "ink": 4456,
+          "restored": 4456,
+          "print": 11851,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.77
+        },
+        "v13_ms": 1990.0,
+        "v13": {
+          "ink": 4456,
+          "restored": 4456,
+          "print": 11851,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.77
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "formula",
+        "inkType": "pencil",
+        "seed": 1013,
+        "sha256": "1fccc87f8caee54b0925216a416cdf8091e419a4e1500703dd5584971ec8fa3b",
+        "v12_ms": 2766.4,
+        "v12": {
+          "ink": 10281,
+          "restored": 10281,
+          "print": 11531,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.75
+        },
+        "v13_ms": 3851.4,
+        "v13": {
+          "ink": 10281,
+          "restored": 10281,
+          "print": 11531,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.75
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "english",
+        "inkType": "pencil",
+        "seed": 1024,
+        "sha256": "d8ea836ffc8884d94469ef8e03b46c022e32e7a8b6a7c52ad4d3986390ee43fb",
+        "v12_ms": 921.5,
+        "v12": {
+          "ink": 2992,
+          "restored": 2950,
+          "print": 12349,
+          "printLost": 16,
+          "overlap": 93,
+          "darkResidualMAE": 1.99
+        },
+        "v13_ms": 1359.7,
+        "v13": {
+          "ink": 2992,
+          "restored": 2950,
+          "print": 12349,
+          "printLost": 16,
+          "overlap": 93,
+          "darkResidualMAE": 1.99
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "geometry",
+        "inkType": "pencil",
+        "seed": 1035,
+        "sha256": "83b8b5c57103fb129419a7bf6e692b59b4bdad5747f222ce22499857e0b8d076",
+        "v12_ms": 1572.9,
+        "v12": {
+          "ink": 4958,
+          "restored": 4957,
+          "print": 23176,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.84
+        },
+        "v13_ms": 2613.9,
+        "v13": {
+          "ink": 4958,
+          "restored": 4957,
+          "print": 23176,
+          "printLost": 0,
+          "overlap": 52,
+          "darkResidualMAE": 0.84
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "graph",
+        "inkType": "pencil",
+        "seed": 1046,
+        "sha256": "ced726a83207cc3849396d306fe7bd86c4f2f346f6fb48d7978b17987f035ae7",
+        "v12_ms": 1531.1,
+        "v12": {
+          "ink": 3425,
+          "restored": 3425,
+          "print": 13049,
+          "printLost": 0,
+          "overlap": 85,
+          "darkResidualMAE": 0.78
+        },
+        "v13_ms": 2728.6,
+        "v13": {
+          "ink": 3425,
+          "restored": 3425,
+          "print": 13049,
+          "printLost": 0,
+          "overlap": 85,
+          "darkResidualMAE": 0.78
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "clean",
+        "seed": 1004,
+        "sha256": "bc2af9ddb965174afd48e2d3b71a909d104dfcb47ab250fe3a04aac78e2396e3",
+        "v12_ms": 689.1,
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 11722,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "v13_ms": 1175.0,
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 11722,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "formula",
+        "inkType": "clean",
+        "seed": 1015,
+        "sha256": "26cd180e6d4e78f13451618430de5a69fb2b40223652f323b92dc0ffb653bc33",
+        "v12_ms": 1691.9,
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 11442,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "v13_ms": 5184.0,
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 11442,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "english",
+        "inkType": "clean",
+        "seed": 1026,
+        "sha256": "df85e6317b88d6c17aa22bf5993341b55f591d308a2127fc1d5c02c48d46b5c4",
+        "v12_ms": 1130.9,
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 12102,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "v13_ms": 1948.4,
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 12102,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "geometry",
+        "inkType": "clean",
+        "seed": 1037,
+        "sha256": "faa07b0f0d8e1b1c31f1acceba0466f3c92ccdf8de669398e30904851e81abfb",
+        "v12_ms": 2977.4,
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 22997,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "v13_ms": 5147.4,
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 22997,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "graph",
+        "inkType": "clean",
+        "seed": 1048,
+        "sha256": "e0f0f8f015ae31ae49425317515597e921beda590c5584fa547abf90ae7c4798",
+        "v12_ms": 3663.4,
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "v13_ms": 4987.6,
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 13022,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "matchesRecordedV12": true
+      }
+    ]
+  },
+  "stress": {
+    "summary": {
+      "black": {
+        "v12": {
+          "ink": 12918,
+          "restored": 7286,
+          "print": 33589,
+          "printLost": 36,
+          "overlap": 110,
+          "restoredPercent": 56.4,
+          "printLostPercent": 0.107,
+          "medianMs": 1788.6,
+          "n": 5,
+          "restoredAtLeast95": 1
+        },
+        "v13": {
+          "ink": 12918,
+          "restored": 12108,
+          "print": 33589,
+          "printLost": 11,
+          "overlap": 110,
+          "restoredPercent": 93.73,
+          "printLostPercent": 0.033,
+          "medianMs": 2556.3,
+          "n": 5,
+          "restoredAtLeast95": 2
+        }
+      },
+      "blue": {
+        "v12": {
+          "ink": 13000,
+          "restored": 12926,
+          "print": 33572,
+          "printLost": 40,
+          "overlap": 123,
+          "restoredPercent": 99.43,
+          "printLostPercent": 0.119,
+          "medianMs": 1120.7,
+          "n": 5,
+          "restoredAtLeast95": 5
+        },
+        "v13": {
+          "ink": 13000,
+          "restored": 12926,
+          "print": 33572,
+          "printLost": 35,
+          "overlap": 123,
+          "restoredPercent": 99.43,
+          "printLostPercent": 0.104,
+          "medianMs": 1916.8,
+          "n": 5,
+          "restoredAtLeast95": 5
+        }
+      },
+      "red": {
+        "v12": {
+          "ink": 12991,
+          "restored": 12930,
+          "print": 34920,
+          "printLost": 77,
+          "overlap": 127,
+          "restoredPercent": 99.53,
+          "printLostPercent": 0.221,
+          "medianMs": 1545.8,
+          "n": 5,
+          "restoredAtLeast95": 5
+        },
+        "v13": {
+          "ink": 12991,
+          "restored": 12930,
+          "print": 34920,
+          "printLost": 72,
+          "overlap": 127,
+          "restoredPercent": 99.53,
+          "printLostPercent": 0.206,
+          "medianMs": 2572.5,
+          "n": 5,
+          "restoredAtLeast95": 5
+        }
+      },
+      "pencil": {
+        "v12": {
+          "ink": 13053,
+          "restored": 12989,
+          "print": 34940,
+          "printLost": 54,
+          "overlap": 112,
+          "restoredPercent": 99.51,
+          "printLostPercent": 0.155,
+          "medianMs": 1259.1,
+          "n": 5,
+          "restoredAtLeast95": 5
+        },
+        "v13": {
+          "ink": 13053,
+          "restored": 12989,
+          "print": 34940,
+          "printLost": 54,
+          "overlap": 112,
+          "restoredPercent": 99.51,
+          "printLostPercent": 0.155,
+          "medianMs": 1824.9,
+          "n": 5,
+          "restoredAtLeast95": 5
+        }
+      },
+      "clean": {
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 33594,
+          "printLost": 0,
+          "overlap": 0,
+          "restoredPercent": null,
+          "printLostPercent": 0.0,
+          "medianMs": 1037.9,
+          "n": 5,
+          "restoredAtLeast95": 0
+        },
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 33594,
+          "printLost": 0,
+          "overlap": 0,
+          "restoredPercent": null,
+          "printLostPercent": 0.0,
+          "medianMs": 2027.3,
+          "n": 5,
+          "restoredAtLeast95": 0
+        }
+      },
+      "all": {
+        "v12": {
+          "ink": 51962,
+          "restored": 46131,
+          "print": 137021,
+          "printLost": 207,
+          "overlap": 472,
+          "restoredPercent": 88.78,
+          "printLostPercent": 0.151,
+          "medianMs": 1402.4499999999998,
+          "n": 20,
+          "restoredAtLeast95": 16
+        },
+        "v13": {
+          "ink": 51962,
+          "restored": 50953,
+          "print": 137021,
+          "printLost": 172,
+          "overlap": 472,
+          "restoredPercent": 98.06,
+          "printLostPercent": 0.126,
+          "medianMs": 2214.5,
+          "n": 20,
+          "restoredAtLeast95": 17
+        }
+      }
+    },
+    "trials": [
+      {
+        "kind": "math-cn",
+        "inkType": "black",
+        "seed": 6003,
+        "sha256": "c01a70d5572180ebe3c280aa171d147e990e7be9e546280006f0d1534833c45e",
+        "v12_ms": 970.8,
+        "v12": {
+          "ink": 2262,
+          "restored": 2262,
+          "print": 5485,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.41
+        },
+        "v13_ms": 1804.0,
+        "v13": {
+          "ink": 2262,
+          "restored": 2262,
+          "print": 5485,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.41
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "formula",
+        "inkType": "black",
+        "seed": 6014,
+        "sha256": "23f83eef2ff094cf8f9393c7d308ec902baed40199b8a832c3c10a1e95dd2da7",
+        "v12_ms": 1788.6,
+        "v12": {
+          "ink": 5004,
+          "restored": 2179,
+          "print": 5574,
+          "printLost": 31,
+          "overlap": 0,
+          "darkResidualMAE": 106.25
+        },
+        "v13_ms": 3535.9,
+        "v13": {
+          "ink": 5004,
+          "restored": 4526,
+          "print": 5574,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 16.42
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "english",
+        "inkType": "black",
+        "seed": 6025,
+        "sha256": "ae2d4b4d6a284333aa13dcd9e0de921da22bc8e27d58eb419b80ff79fad43170",
+        "v12_ms": 1213.1,
+        "v12": {
+          "ink": 1461,
+          "restored": 635,
+          "print": 5687,
+          "printLost": 0,
+          "overlap": 48,
+          "darkResidualMAE": 102.35
+        },
+        "v13_ms": 1965.8,
+        "v13": {
+          "ink": 1461,
+          "restored": 1278,
+          "print": 5687,
+          "printLost": 11,
+          "overlap": 48,
+          "darkResidualMAE": 23.26
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "geometry",
+        "inkType": "black",
+        "seed": 6036,
+        "sha256": "ba7128cde029510467c730ea38d1187058ed784d51b85d1dad91d79a6b13d94d",
+        "v12_ms": 1824.6,
+        "v12": {
+          "ink": 2449,
+          "restored": 1214,
+          "print": 10870,
+          "printLost": 5,
+          "overlap": 29,
+          "darkResidualMAE": 89.25
+        },
+        "v13_ms": 3300.6,
+        "v13": {
+          "ink": 2449,
+          "restored": 2412,
+          "print": 10870,
+          "printLost": 0,
+          "overlap": 29,
+          "darkResidualMAE": 3.0
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "graph",
+        "inkType": "black",
+        "seed": 6047,
+        "sha256": "7b9276f596601c84cec030db9aec0ea493a287837de145a6d75bd9d9e46c10cb",
+        "v12_ms": 1810.6,
+        "v12": {
+          "ink": 1742,
+          "restored": 996,
+          "print": 5973,
+          "printLost": 0,
+          "overlap": 33,
+          "darkResidualMAE": 78.68
+        },
+        "v13_ms": 2556.3,
+        "v13": {
+          "ink": 1742,
+          "restored": 1630,
+          "print": 5973,
+          "printLost": 0,
+          "overlap": 33,
+          "darkResidualMAE": 12.04
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "blue",
+        "seed": 6000,
+        "sha256": "f967108424c6e237e8e33e32f2c610d60a3e55fa246b3d8f6ffd7242fd36e743",
+        "v12_ms": 740.8,
+        "v12": {
+          "ink": 2268,
+          "restored": 2268,
+          "print": 5482,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.42
+        },
+        "v13_ms": 1282.5,
+        "v13": {
+          "ink": 2268,
+          "restored": 2268,
+          "print": 5482,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.42
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "formula",
+        "inkType": "blue",
+        "seed": 6011,
+        "sha256": "9bcae621c18e144e6bb4c18a98152cee0e79dc17b89ae54c416a53fc9a121b19",
+        "v12_ms": 1120.7,
+        "v12": {
+          "ink": 5107,
+          "restored": 5107,
+          "print": 5564,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.49
+        },
+        "v13_ms": 1916.8,
+        "v13": {
+          "ink": 5107,
+          "restored": 5107,
+          "print": 5564,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.49
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "english",
+        "inkType": "blue",
+        "seed": 6022,
+        "sha256": "a3caac1137e3540467420f42bb851b215818bf5967de868d4e54df010158b365",
+        "v12_ms": 719.6,
+        "v12": {
+          "ink": 1444,
+          "restored": 1407,
+          "print": 5688,
+          "printLost": 23,
+          "overlap": 48,
+          "darkResidualMAE": 1.82
+        },
+        "v13_ms": 1221.8,
+        "v13": {
+          "ink": 1444,
+          "restored": 1407,
+          "print": 5688,
+          "printLost": 23,
+          "overlap": 48,
+          "darkResidualMAE": 1.82
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "geometry",
+        "inkType": "blue",
+        "seed": 6033,
+        "sha256": "053e714e6023ac2111f897e38996b4e324947eb412b5738a4a6f40d0bfe8d6f9",
+        "v12_ms": 1619.8,
+        "v12": {
+          "ink": 2449,
+          "restored": 2433,
+          "print": 10869,
+          "printLost": 9,
+          "overlap": 30,
+          "darkResidualMAE": 0.76
+        },
+        "v13_ms": 3310.6,
+        "v13": {
+          "ink": 2449,
+          "restored": 2433,
+          "print": 10869,
+          "printLost": 4,
+          "overlap": 30,
+          "darkResidualMAE": 0.76
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "graph",
+        "inkType": "blue",
+        "seed": 6044,
+        "sha256": "ad46a7adda780e2092f05a61d89f51d7ea1d226dcfc00bb44f8e284ad1c799ea",
+        "v12_ms": 1632.9,
+        "v12": {
+          "ink": 1732,
+          "restored": 1711,
+          "print": 5969,
+          "printLost": 8,
+          "overlap": 45,
+          "darkResidualMAE": 0.85
+        },
+        "v13_ms": 2595.3,
+        "v13": {
+          "ink": 1732,
+          "restored": 1711,
+          "print": 5969,
+          "printLost": 8,
+          "overlap": 45,
+          "darkResidualMAE": 0.85
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "red",
+        "seed": 6001,
+        "sha256": "bf8cb5e7472e9c53bd99d46db54d8b935ab560706ae916a5bc182af0689e4e8b",
+        "v12_ms": 1074.1,
+        "v12": {
+          "ink": 2244,
+          "restored": 2244,
+          "print": 5749,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.43
+        },
+        "v13_ms": 1786.5,
+        "v13": {
+          "ink": 2244,
+          "restored": 2244,
+          "print": 5749,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.43
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "formula",
+        "inkType": "red",
+        "seed": 6012,
+        "sha256": "6b1d6ea1a5ec63b4c5c512a0904ec854ffbe9eccafa41a5eaff65cf530331b43",
+        "v12_ms": 1592.6,
+        "v12": {
+          "ink": 5091,
+          "restored": 5091,
+          "print": 5757,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.49
+        },
+        "v13_ms": 2824.6,
+        "v13": {
+          "ink": 5091,
+          "restored": 5091,
+          "print": 5757,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.49
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "english",
+        "inkType": "red",
+        "seed": 6023,
+        "sha256": "d6c02f481c444fb3d77f3f80aefa3c992ec81a770e0810bba235b9fab8b432d0",
+        "v12_ms": 871.2,
+        "v12": {
+          "ink": 1446,
+          "restored": 1421,
+          "print": 6019,
+          "printLost": 50,
+          "overlap": 52,
+          "darkResidualMAE": 1.33
+        },
+        "v13_ms": 1308.1,
+        "v13": {
+          "ink": 1446,
+          "restored": 1421,
+          "print": 6019,
+          "printLost": 50,
+          "overlap": 52,
+          "darkResidualMAE": 1.33
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "geometry",
+        "inkType": "red",
+        "seed": 6034,
+        "sha256": "411533de5bfe60a286d2a0d5351b900581a16abd7350a14ac9498fd0b1eed7e5",
+        "v12_ms": 1621.9,
+        "v12": {
+          "ink": 2482,
+          "restored": 2469,
+          "print": 11236,
+          "printLost": 13,
+          "overlap": 31,
+          "darkResidualMAE": 0.64
+        },
+        "v13_ms": 3304.7,
+        "v13": {
+          "ink": 2482,
+          "restored": 2469,
+          "print": 11236,
+          "printLost": 8,
+          "overlap": 31,
+          "darkResidualMAE": 0.64
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "graph",
+        "inkType": "red",
+        "seed": 6045,
+        "sha256": "e5b4d8a2681dd270b52102bc120ba69699fe3f5e149b775f65fe926cdefad4be",
+        "v12_ms": 1545.8,
+        "v12": {
+          "ink": 1728,
+          "restored": 1705,
+          "print": 6159,
+          "printLost": 14,
+          "overlap": 44,
+          "darkResidualMAE": 0.85
+        },
+        "v13_ms": 2572.5,
+        "v13": {
+          "ink": 1728,
+          "restored": 1705,
+          "print": 6159,
+          "printLost": 14,
+          "overlap": 44,
+          "darkResidualMAE": 0.85
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "pencil",
+        "seed": 6002,
+        "sha256": "6c02c9f11e5cf258d9c2dcdf0e9712e6167baa6599d4bce50442f7a79d1b3018",
+        "v12_ms": 1188.2,
+        "v12": {
+          "ink": 2291,
+          "restored": 2291,
+          "print": 5752,
+          "printLost": 9,
+          "overlap": 0,
+          "darkResidualMAE": 0.46
+        },
+        "v13_ms": 1310.4,
+        "v13": {
+          "ink": 2291,
+          "restored": 2291,
+          "print": 5752,
+          "printLost": 9,
+          "overlap": 0,
+          "darkResidualMAE": 0.46
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "formula",
+        "inkType": "pencil",
+        "seed": 6013,
+        "sha256": "33d4fff5cfca2c14a4e179f5996326bfa3e7d16959ee0d0c646ded9aad1bd5de",
+        "v12_ms": 1259.1,
+        "v12": {
+          "ink": 5077,
+          "restored": 5077,
+          "print": 5764,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.6
+        },
+        "v13_ms": 1824.9,
+        "v13": {
+          "ink": 5077,
+          "restored": 5077,
+          "print": 5764,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": 0.6
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "english",
+        "inkType": "pencil",
+        "seed": 6024,
+        "sha256": "c6edd5339f2a665bf31f3e34a404db510271b7e550531091e5807695d521f8df",
+        "v12_ms": 686.6,
+        "v12": {
+          "ink": 1453,
+          "restored": 1419,
+          "print": 6018,
+          "printLost": 26,
+          "overlap": 52,
+          "darkResidualMAE": 1.7
+        },
+        "v13_ms": 1308.1,
+        "v13": {
+          "ink": 1453,
+          "restored": 1419,
+          "print": 6018,
+          "printLost": 26,
+          "overlap": 52,
+          "darkResidualMAE": 1.7
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "geometry",
+        "inkType": "pencil",
+        "seed": 6035,
+        "sha256": "fb1ef80e3960a78ed220dea2cf411b348dad77cd4fbad7e26c4f31e42297f922",
+        "v12_ms": 1771.1,
+        "v12": {
+          "ink": 2476,
+          "restored": 2464,
+          "print": 11241,
+          "printLost": 10,
+          "overlap": 31,
+          "darkResidualMAE": 0.62
+        },
+        "v13_ms": 2463.2,
+        "v13": {
+          "ink": 2476,
+          "restored": 2464,
+          "print": 11241,
+          "printLost": 10,
+          "overlap": 31,
+          "darkResidualMAE": 0.62
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "graph",
+        "inkType": "pencil",
+        "seed": 6046,
+        "sha256": "2a9b5719d1f84670a5c9fddc3fe7d8f8af766ad76a27f780ddd1e3dee797cf99",
+        "v12_ms": 1664.0,
+        "v12": {
+          "ink": 1756,
+          "restored": 1738,
+          "print": 6165,
+          "printLost": 9,
+          "overlap": 29,
+          "darkResidualMAE": 0.76
+        },
+        "v13_ms": 2650.5,
+        "v13": {
+          "ink": 1756,
+          "restored": 1738,
+          "print": 6165,
+          "printLost": 9,
+          "overlap": 29,
+          "darkResidualMAE": 0.76
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "math-cn",
+        "inkType": "clean",
+        "seed": 6004,
+        "sha256": "b528f9526f73ce3c61db61998e457f87e948a64c00fe6cb040298dc45d838d4f",
+        "v12_ms": 1037.9,
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5484,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "v13_ms": 1521.6,
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5484,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "formula",
+        "inkType": "clean",
+        "seed": 6015,
+        "sha256": "c1ca149fa90523b45db307f8a818b3d21b1659fe480cd59bf703718a5e4f6759",
+        "v12_ms": 1031.5,
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5568,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "v13_ms": 2027.3,
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5568,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "english",
+        "inkType": "clean",
+        "seed": 6026,
+        "sha256": "c7ec217c0aba47354c46baf48cd20644ef9c2a286e94897f644af2fbeb7483dc",
+        "v12_ms": 922.4,
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5692,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "v13_ms": 1935.1,
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5692,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "geometry",
+        "inkType": "clean",
+        "seed": 6037,
+        "sha256": "35d1c82f7ef49ed2923b4061769eec4df3d82372e64bd870a6c8a811648e6e27",
+        "v12_ms": 1541.9,
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 10877,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "v13_ms": 2581.4,
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 10877,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "matchesRecordedV12": true
+      },
+      {
+        "kind": "graph",
+        "inkType": "clean",
+        "seed": 6048,
+        "sha256": "f92553dd63bc1e492c57dd02004544fdf9f895665ea9c08ff8b5f15d10a4a106",
+        "v12_ms": 1601.7,
+        "v12": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5973,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "v13_ms": 3667.5,
+        "v13": {
+          "ink": 0,
+          "restored": 0,
+          "print": 5973,
+          "printLost": 0,
+          "overlap": 0,
+          "darkResidualMAE": null
+        },
+        "matchesRecordedV12": true
+      }
+    ]
+  }
+}

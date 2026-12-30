@@ -1,0 +1,46 @@
+{
+  "name": "retrybook",
+  "version": "1.2.0",
+  "license": "MIT",
+  "description": "拾题 · A local-first mistake notebook for spaced review and printable practice.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "prebuild": "node scripts/prepare-catalog.mjs",
+    "build": "tsc --noEmit && vite build && node precache.mjs",
+    "start": "node server.mjs",
+    "predev": "node scripts/prepare-catalog.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "pretest": "node scripts/prepare-catalog.mjs",
+    "test": "node --test tests/*.test.mjs family/*.test.mjs",
+    "test:ocr": "node --test ocr/*.test.mjs",
+    "test:pdf": "node --test pdf/*.test.mjs",
+    "test:vision": "node --test formula/*.test.mjs cleanup/*.test.mjs",
+    "test:all": "npm test && npm run test:ocr && npm run test:pdf",
+    "test:e2e": "node tests/e2e.mjs && node tests/family-ui.mjs",
+    "knowledge:rebuild": "python3 knowledge/extract.py && python3 knowledge/build.py && node knowledge/lexicon.mjs && python3 knowledge/guide.py",
+    "test:knowledge": "node tests/benchmark.mjs && node tests/blind.mjs && node tests/blind.mjs --final && node tests/knowledge-ui.mjs",
+    "test:ui": "node tests/entry-ui.mjs && node tests/study-ui.mjs && node tests/papers-ui.mjs && node tests/visual-ui.mjs",
+    "test:local": "node tests/reminder.mjs && node tests/network.mjs && node tests/knowledge-ui.mjs",
+    "test:models": "node --test formula/*.test.mjs cleanup/*.test.mjs semantic/*.test.mjs && node tests/upgrade-ui.mjs",
+    "test:semantic": "node semantic/evaluate.mjs && node semantic/evaluate.mjs --holdout && node semantic/evaluate.mjs --topics",
+    "semantic:rebuild": "ocr/.venv/bin/python -I -B semantic/terms.py tmp/books && ocr/.venv/bin/python -I -B semantic/engine.py build tmp/books"
+  },
+  "dependencies": {
+    "katex": "^0.16.27",
+    "lucide-react": "0.577.0",
+    "playwright-core": "^1.57.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.7",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.1"
+  }
+}

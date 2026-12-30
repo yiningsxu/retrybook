@@ -1,0 +1,173 @@
+.ai-tools {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin: 9px 0 3px;
+}
+.ai-tools button,
+.ai-suggest,
+.ai-tabs button {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 550;
+  background: var(--surface);
+}
+.ai-tools svg,
+.ai-info svg {
+  color: var(--green);
+}
+.ai-tools button:hover,
+.ai-suggest {
+  background: var(--warm-soft);
+  color: var(--deep);
+}
+.ai-suggest {
+  width: 100%;
+  padding-inline: 10px;
+  margin-top: 8px;
+  font-size: 13px;
+}
+.ai-tool.stack {
+  gap: 13px;
+}
+.ai-tool .btn,
+.ai-tool .link {
+  min-height: 43px;
+}
+.ai-stage {
+  padding: 9px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 105px;
+}
+.ai-region {
+  position: relative;
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+  overflow: hidden;
+  max-width: 100%;
+  -webkit-user-select: none;
+}
+.ai-region.locked {
+  touch-action: auto;
+  cursor: default;
+}
+.ai-stage img {
+  display: block;
+  pointer-events: none;
+  max-width: 100%;
+  max-height: 42dvh;
+  width: auto;
+  height: auto;
+}
+.ai-region span {
+  position: absolute;
+  pointer-events: none;
+  border: 2px solid #e95b32;
+  box-shadow: 0 0 0 1000px #302c2359;
+}
+.ai-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--surface-soft);
+  border-radius: 13px;
+}
+.ai-tabs button {
+  flex: 1;
+  background: transparent;
+  color: var(--gray);
+  border-color: transparent;
+}
+.ai-tabs button[aria-pressed='true'] {
+  background: var(--surface);
+  color: var(--deep);
+  border-color: var(--line);
+  box-shadow: 0 1px 4px #0001;
+}
+.ai-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.ai-info svg {
+  margin-top: 2px;
+}
+.ai-math,
+.ai-advice {
+  background: var(--surface-soft);
+  padding: 12px;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.ai-advice {
+  color: var(--deep);
+  font-size: 13px;
+  background: var(--warm-soft);
+}
+.ai-math {
+  max-height: 230px;
+  overflow: auto;
+  font-size: 17px;
+}
+.ai-tool .ai-existing {
+  max-height: 140px;
+  overflow: auto;
+}
+.ai-tool .ai-existing summary {
+  min-height: 30px;
+  font-size: 14px;
+  color: var(--deep);
+}
+.ai-tool textarea {
+  font-size: 16px;
+}
+.semantic-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--gray);
+  font-size: 12px;
+  flex-wrap: wrap;
+  min-height: 18px;
+}
+.semantic-status svg {
+  color: var(--green);
+}
+.semantic-status button {
+  font-size: 13px;
+  color: var(--deep);
+}
+@media (max-width: 540px) {
+  .ai-stage {
+    padding: 4px;
+  }
+  .ai-stage img {
+    max-height: 34dvh;
+  }
+  .ai-tools button,
+  .ai-tabs button {
+    font-size: 13px;
+  }
+  .ai-tool .chip {
+    font-size: 13px;
+  }
+}
+
+.ai-tool .ai-clean-modes button{min-width:0;line-height:1.35;padding:5px 4px;min-height:44px}
+@media(max-width:410px){.ai-tool .ai-clean-modes button{font-size:12px}}

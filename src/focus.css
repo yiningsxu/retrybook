@@ -1,0 +1,136 @@
+#root:has(.focus-session) :is(.sidebar, .mobile-nav, .top .tools > .icon) {
+  display: none;
+}
+#root:has(.focus-session) main.page-review {
+  margin: 0;
+  padding-bottom: calc(34px + env(safe-area-inset-bottom));
+}
+#root:has(.focus-session) main.page-review .container {
+  max-width: 790px;
+}
+main.page-review:has(.focus-session) .top {
+  min-height: 76px;
+  border-bottom: 1px solid var(--line);
+}
+.page-review .top .user:before {
+  display: none;
+}
+.session-top {
+  display: grid;
+  gap: 8px;
+  padding-top: 10px;
+}
+.session-top .between {
+  font-size: 14px;
+  color: var(--gray);
+  font-variant-numeric: tabular-nums;
+}
+.session-top b {
+  color: var(--ink);
+  font-size: 16px;
+}
+.session-top progress {
+  height: 5px;
+}
+.session-top .link,
+.workspace .link {
+  min-height: 44px;
+}
+.study-page {
+  position: relative;
+}
+.study-page h2 {
+  font-size: 21px;
+}
+.study-page .problem {
+  padding-bottom: 12px;
+  line-height: 1.9;
+}
+.study-page .problem .practice {
+  max-height: 60vh;
+}
+.workspace {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.workspace .between {
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.workspace label,
+.draft-ok {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.workspace label {
+  font-weight: 550;
+}
+.draft-ok {
+  color: var(--green);
+  font-size: 13px;
+}
+.workspace .discard {
+  justify-self: end;
+  font-size: 13px;
+  color: var(--gray);
+}
+.workspace .scratch {
+  border: 0;
+  border-radius: 0;
+  background: repeating-linear-gradient(transparent, transparent 35px, var(--line) 35px, var(--line) 36px);
+  padding: 0 4px;
+  font-size: 17px;
+  line-height: 36px;
+}
+.study-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 3px;
+}
+.study-actions .btn.primary {
+  flex: 1;
+  min-height: 48px;
+  font-size: 16px;
+}
+.study-actions .link {
+  min-height: 46px;
+}
+@media (max-width: 510px) {
+  .session-top .between {
+    font-size: 13px;
+  }
+  .session-top .between .link {
+    font-size: 14px;
+  }
+  .session-top {
+    padding-top: 3px;
+    gap: 5px;
+  }
+  main.page-review:has(.focus-session) .top {
+    min-height: 65px;
+  }
+  .study-actions {
+    position: sticky;
+    bottom: 0;
+    background: var(--surface);
+    padding: 10px 0 max(10px, env(safe-area-inset-bottom));
+    z-index: 1;
+  }
+  .study-page h2 {
+    font-size: 19px;
+  }
+  .review.focus-session .study-page {
+    padding: 18px 16px;
+    gap: 14px;
+  }
+}
+@media (max-width: 360px) {
+  .session-left {
+    display: none;
+  }
+}

@@ -1,0 +1,1014 @@
+{
+  "summary": {
+    "clean": {
+      "n": 24,
+      "before": {
+        "literal": 0,
+        "mathml": 0,
+        "medianMs": 331.5,
+        "p95Ms": 381
+      },
+      "after": {
+        "literal": 10,
+        "mathml": 22,
+        "medianMs": 1112.5,
+        "p95Ms": 1782
+      },
+      "gated": 23
+    },
+    "tilt": {
+      "n": 24,
+      "before": {
+        "literal": 1,
+        "mathml": 4,
+        "medianMs": 299,
+        "p95Ms": 356
+      },
+      "after": {
+        "literal": 9,
+        "mathml": 22,
+        "medianMs": 1037.5,
+        "p95Ms": 1365
+      },
+      "gated": 20
+    },
+    "all": {
+      "n": 48,
+      "before": {
+        "literal": 1,
+        "mathml": 4,
+        "medianMs": 314.5,
+        "p95Ms": 381
+      },
+      "after": {
+        "literal": 19,
+        "mathml": 44,
+        "medianMs": 1073,
+        "p95Ms": 1743
+      },
+      "gated": 43
+    }
+  },
+  "result": [
+    {
+      "type": "clean",
+      "i": 0,
+      "label": "一次方程",
+      "truth": "3x+5=20",
+      "imageSha256": "c4402d8008ec54db2bff55fee0a483ac0c0778d8ebf7d69acb6f6950317b99cc",
+      "before": {
+        "text": "$3c+5=20$",
+        "ms": 290,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$3x+5=20$",
+        "ms": 1002,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 1,
+      "label": "二次方程",
+      "truth": "x^{2}+5x+6=0",
+      "imageSha256": "0fff0297df964f4d100d941895a85fed00b112624a3d440b222575c06f091146",
+      "before": {
+        "text": "α$c^{2}+5c+6=0$",
+        "ms": 284,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$x^{2}+5x+6=0$",
+        "ms": 990,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 2,
+      "label": "乘法公式",
+      "truth": "(a+b)^2=a^2+2ab+b^2",
+      "imageSha256": "624b6943ad7024f2f96fc17b3b56fc3d4a2820d7a8222f6d3838ec0ea91c5cf5",
+      "before": {
+        "text": "$(a+b)^{2}=a^{2}+2ab+b2$",
+        "ms": 306,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$(a+b)^{2}=a^{2}+2a b+b^{2}$",
+        "ms": 1064,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 3,
+      "label": "勾股定理",
+      "truth": "a^2+b^2=c^2",
+      "imageSha256": "dd95e392ecad16e8a51cfc250f520b12f03ad2686ba4c9b44a43cc98311ce58d",
+      "before": {
+        "text": "$a^{2}+b^{2}=c2$",
+        "ms": 302,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$a^{2}+b^{2}=c^{2}$",
+        "ms": 1086,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 4,
+      "label": "科学记数",
+      "truth": "2.5\\times10^{-4}",
+      "imageSha256": "d1d08d3a35e75c3484a23f90508aea27be90dc532d054f52f8e31f82c2f53828",
+      "before": {
+        "text": "$2.5x10-4$",
+        "ms": 358,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$2.5\\times10^{-4}$",
+        "ms": 1261,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 5,
+      "label": "上下标",
+      "truth": "a_{1}^{2}+a_{2}^{2}=25",
+      "imageSha256": "2b3cdf7664dbc19bcbde8baeb8ba49c829388dca4360bb367c4736f8f169bad3",
+      "before": {
+        "text": "$a^{2}+a^{2}2=25$",
+        "ms": 344,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$a_{1}^{2}+a_{2}^{2}=25$",
+        "ms": 1144,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 6,
+      "label": "分数",
+      "truth": "\\frac{3}{4}+\\frac{1}{6}",
+      "imageSha256": "0b103023d22a2228b7de866ccdd00864e775ec817627305dbdbfe7e43e2fd875",
+      "before": {
+        "text": "3 1\n+\n$4-6$",
+        "ms": 371,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{3}{4}+\\frac{1}{6}$",
+        "ms": 1081,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 7,
+      "label": "负分数",
+      "truth": "-\\frac{5}{8}",
+      "imageSha256": "a961dcd6b0d1a5c62dbed2f85526472da32ba901e1678377989c5483e5870e4d",
+      "before": {
+        "text": "5\n8",
+        "ms": 293,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$-{\\frac{5}{8}}$",
+        "ms": 1082,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 8,
+      "label": "分式方程",
+      "truth": "\\frac{x+1}{x-2}=2",
+      "imageSha256": "63bb2f83086be0865d13a4444275b84310c8d8d352d0e812d043e2a0b8d65e36",
+      "before": {
+        "text": "$c+1$\n$=2$\n-2",
+        "ms": 338,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\frac{x+1}{x-2}}=2$",
+        "ms": 1042,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 9,
+      "label": "分式化简",
+      "truth": "\\frac{x^2-9}{x-3}",
+      "imageSha256": "ee90003872e706742cd3c7211777ba5021efa0d2e12c6c2e0fb63d25d19a8d90",
+      "before": {
+        "text": "$x22-9$\nc-3",
+        "ms": 341,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${x^{2}-9}$",
+        "ms": 1257,
+        "literal": false,
+        "match": false
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 10,
+      "label": "含分母一次方程",
+      "truth": "\\frac{2x-1}{3}-\\frac{x+2}{4}=1",
+      "imageSha256": "53d4f19db304fe36464ca9e0b8a4283b95019c3e0cb77d5fff9d27d70f61e5c8",
+      "before": {
+        "text": "$2c-1c+2$\n$=1$\n3 4",
+        "ms": 381,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\frac{2x-1}{3}}-{\\frac{x+2}{4}}=1$",
+        "ms": 1457,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 11,
+      "label": "反比例函数",
+      "truth": "y=\\frac{12}{x}",
+      "imageSha256": "0d0df4286f0fb0bbfa9ccac2992d9528b6e7717956fd0c00026fa8f797f4fc16",
+      "before": {
+        "text": "12\n$y=$\nC",
+        "ms": 327,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$y={\\frac{12}{x}}$",
+        "ms": 1182,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 12,
+      "label": "平方根",
+      "truth": "\\sqrt{49}",
+      "imageSha256": "3784b1087ffeee9086b6d5d20f1e1df99b003a2400b2258088c324895b15b5e6",
+      "before": {
+        "text": "/49",
+        "ms": 358,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\sqrt{49}$",
+        "ms": 1016,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 13,
+      "label": "二次根式",
+      "truth": "\\sqrt{3}+2\\sqrt{12}",
+      "imageSha256": "2b369f3c0440ed5dfdc138ade5e2b21fd605f5aeef8fa9efa46603869690e737",
+      "before": {
+        "text": "√$3+2$√12",
+        "ms": 297,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\sqrt{3}}+2{\\sqrt{12}}$",
+        "ms": 1104,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 14,
+      "label": "带指数的根式",
+      "truth": "\\sqrt{x^2+4}",
+      "imageSha256": "3ba725d9e58de0e1857754e18e04a4a8d41d3daa4734d53e3de868d52e79a320",
+      "before": {
+        "text": "α$c2+4$",
+        "ms": 282,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\sqrt{x^{2}+4}$",
+        "ms": 1038,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 15,
+      "label": "三次根式",
+      "truth": "\\sqrt[3]{27}",
+      "imageSha256": "2a82349a8d90cc6ce97fdf7fc8f07c871a7a33407233c97a42e995d537e71869",
+      "before": {
+        "text": "/27",
+        "ms": 281,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\hat{\\nu}}{\\hat{2}}{\\hat{\\mathrm{27}}}$",
+        "ms": 1121,
+        "literal": false,
+        "match": false
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 16,
+      "label": "根式与分数",
+      "truth": "\\frac{\\sqrt{3}}{2}",
+      "imageSha256": "61d97d78fa6f1ec626acb473f357c62a2875c9cbdc4780a53a07dd9ecd78d5e0",
+      "before": {
+        "text": "√3\n2",
+        "ms": 294,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{\\sqrt{3}}{2}$",
+        "ms": 1026,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 17,
+      "label": "求根公式",
+      "truth": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+      "imageSha256": "41a7a4c6732430e0bc88966c0a472b70b8bbfd699d038592874dc722e2b97d3e",
+      "before": {
+        "text": "$-b\\pm $ √$b2-4ac$\n$c=$\n2a",
+        "ms": 350,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$x={\\frac{-b\\pm{\\sqrt{b^{2}-4a c}}}{2a}}$",
+        "ms": 2067,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 18,
+      "label": "三角函数",
+      "truth": "\\sin 30^{\\circ}=\\frac{1}{2}",
+      "imageSha256": "c44bac9c3a079b296c022c0e3c258fbe54465ffde92b39a6ae22cecc98724907",
+      "before": {
+        "text": "1\nsin 30° 三\n2",
+        "ms": 808,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\sin30^{\\circ}={\\frac{1}{2}}$",
+        "ms": 1782,
+        "literal": false,
+        "match": true
+      },
+      "detected": false
+    },
+    {
+      "type": "clean",
+      "i": 19,
+      "label": "不等式",
+      "truth": "2x-3\\leq7",
+      "imageSha256": "f081ac70adfaa7a598b935717abb274836faf7c100519868cf66fd615b0cc63f",
+      "before": {
+        "text": "$2c-3\\le 7$",
+        "ms": 332,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$2x-3\\leq7$",
+        "ms": 1743,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 20,
+      "label": "绝对值",
+      "truth": "|x-3|=5",
+      "imageSha256": "fca83dc5f8e075486dc2d8987eb43bf0175f01258801e66e2b74c6f03e1d1677",
+      "before": {
+        "text": "[c - 3| $=5$",
+        "ms": 347,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$|x-3|=5$",
+        "ms": 1143,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 21,
+      "label": "分母有理化",
+      "truth": "\\frac{1}{\\sqrt{2}+1}",
+      "imageSha256": "9249f6fc847e93497f0ea46fcf53390ae274f16253b8e94fb456c996ff8da59c",
+      "before": {
+        "text": "1\n√$2+1$",
+        "ms": 331,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{1}{\\sqrt{2}+1}$",
+        "ms": 1170,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 22,
+      "label": "函数",
+      "truth": "y=-2x^2+3x-1",
+      "imageSha256": "7076fd90ce264c567d701f34c8aea2af68880f845154d8128ef76844efc723ef",
+      "before": {
+        "text": "$y=-2x^{2}+3c-1$",
+        "ms": 316,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$y=-2x^{2}+3x-1$",
+        "ms": 988,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "clean",
+      "i": 23,
+      "label": "嵌套分数",
+      "truth": "\\frac{1}{1+\\frac{1}{x}}",
+      "imageSha256": "110e7a833bc6ca8d6c725f6506abeae5cb073a861fc52b718a0a8318f586be68",
+      "before": {
+        "text": "1\n$1+1$\nC",
+        "ms": 342,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{1}{1+{\\frac{1}{x}}}$",
+        "ms": 1194,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 0,
+      "label": "一次方程",
+      "truth": "3x+5=20",
+      "imageSha256": "396652b6f19250a88875f40fefa794507c2faf49b00563e5697983e02524bee5",
+      "before": {
+        "text": "$3c+5=20$",
+        "ms": 343,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$3x+5=20$",
+        "ms": 951,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 1,
+      "label": "二次方程",
+      "truth": "x^{2}+5x+6=0",
+      "imageSha256": "99c6fa2e76a9998b5398a4308e4131c5cc9673aed75244f69cc4cf9b9e1edf19",
+      "before": {
+        "text": "$x^{2}+5x+6=0$",
+        "ms": 270,
+        "literal": true,
+        "match": true
+      },
+      "after": {
+        "text": "$x^{2}+5x+6=0$",
+        "ms": 953,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 2,
+      "label": "乘法公式",
+      "truth": "(a+b)^2=a^2+2ab+b^2",
+      "imageSha256": "1b1bd560845ae2ac43185291d20a56451275c50c28082003fd8825cdbaf11c29",
+      "before": {
+        "text": "$(a+b)^{2}=a^{2}+2ab+b^{2}$",
+        "ms": 425,
+        "literal": false,
+        "match": true
+      },
+      "after": {
+        "text": "$(a+b)^{2}=a^{2}+2a b+b^{2}$",
+        "ms": 1365,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 3,
+      "label": "勾股定理",
+      "truth": "a^2+b^2=c^2",
+      "imageSha256": "a022353914f22207e4c1f74d6881df759a68552b536f5baf76f8534ea412b65b",
+      "before": {
+        "text": "$a^{2}+b^{2}=c^{2}$",
+        "ms": 292,
+        "literal": false,
+        "match": true
+      },
+      "after": {
+        "text": "$a^{2}+b^{2}=c^{2}$",
+        "ms": 1150,
+        "literal": false,
+        "match": true
+      },
+      "detected": false
+    },
+    {
+      "type": "tilt",
+      "i": 4,
+      "label": "科学记数",
+      "truth": "2.5\\times10^{-4}",
+      "imageSha256": "20c3a876b714cd6bac56bad7f19791f1db7dafddeff14c4417ec5427c70f05ad",
+      "before": {
+        "text": "$2.5\\times 10-4$",
+        "ms": 273,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$2.5\\times10^{-4}$",
+        "ms": 1032,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 5,
+      "label": "上下标",
+      "truth": "a_{1}^{2}+a_{2}^{2}=25",
+      "imageSha256": "7069210595c540321c9cb38dcc13c822e1fd5e8ff926d4ea597d7b2fbbc3252d",
+      "before": {
+        "text": "$a^{2}+a^{2}=25$",
+        "ms": 292,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$a_{1}^{2}+a_{2}^{2}=25$",
+        "ms": 1091,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 6,
+      "label": "分数",
+      "truth": "\\frac{3}{4}+\\frac{1}{6}",
+      "imageSha256": "e5e4b3f3937258144c1b67ab998f3eb0b039fb2192a821d4dbc7de69b7daf564",
+      "before": {
+        "text": "3 1\n$4+6$",
+        "ms": 356,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\frac{3}{4}}+{\\frac{1}{6}}$",
+        "ms": 1172,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 7,
+      "label": "负分数",
+      "truth": "-\\frac{5}{8}",
+      "imageSha256": "c92229c3c5f9c47d0541482315508220962ee2d55b07a0e995d7c0c700a89ef4",
+      "before": {
+        "text": "5\n8",
+        "ms": 306,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$-{\\frac{5}{8}}$",
+        "ms": 977,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 8,
+      "label": "分式方程",
+      "truth": "\\frac{x+1}{x-2}=2",
+      "imageSha256": "611364db8cf04674f3b7abce23c1c4e864eee7da4cdf27415dba0ba35e5e1d15",
+      "before": {
+        "text": "$c+1$\n$=2$\nc-2",
+        "ms": 313,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\frac{x+1}{x-2}}=2$",
+        "ms": 1029,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 9,
+      "label": "分式化简",
+      "truth": "\\frac{x^2-9}{x-3}",
+      "imageSha256": "1799ebb85c179ff07a0bfbe1d337e8daacfdfb17f45716ff482e50d670e5e981",
+      "before": {
+        "text": "-9\nC-3",
+        "ms": 291,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{x^{2}-9}{x-3}$",
+        "ms": 1050,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 10,
+      "label": "含分母一次方程",
+      "truth": "\\frac{2x-1}{3}-\\frac{x+2}{4}=1",
+      "imageSha256": "cf5cc6d134d59843932b3dd9d5fe2f051639d538fd1fb3da3fa7be086a77a915",
+      "before": {
+        "text": "$2c-1c+2$\n1\n3 4",
+        "ms": 347,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\frac{2x-1}{-3}}-{\\frac{x+2}{4}}=1$",
+        "ms": 1225,
+        "literal": false,
+        "match": false
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 11,
+      "label": "反比例函数",
+      "truth": "y=\\frac{12}{x}",
+      "imageSha256": "ae3ee958c849d414003ebbe596134587f9e1d116e75583f65bfb641a3134ea8b",
+      "before": {
+        "text": "12\n$y=$\nC",
+        "ms": 313,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$y={\\frac{12}{x}}$",
+        "ms": 964,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 12,
+      "label": "平方根",
+      "truth": "\\sqrt{49}",
+      "imageSha256": "c1b01a82c7d9eee08e9c036ae91ecf7525619b16049f6c9cbfbee5321dc713d8",
+      "before": {
+        "text": "49",
+        "ms": 279,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\sqrt{49}}$",
+        "ms": 903,
+        "literal": false,
+        "match": true
+      },
+      "detected": false
+    },
+    {
+      "type": "tilt",
+      "i": 13,
+      "label": "二次根式",
+      "truth": "\\sqrt{3}+2\\sqrt{12}",
+      "imageSha256": "71bf24242af24a292fe7f3f7807363009188822c418761063c2b468106205d65",
+      "before": {
+        "text": "√$3+2V12$",
+        "ms": 271,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${\\sqrt{3}}+2{\\sqrt{12}}$",
+        "ms": 1043,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 14,
+      "label": "带指数的根式",
+      "truth": "\\sqrt{x^2+4}",
+      "imageSha256": "2ce3c13dc4744769404265ca3f252555a803703247405807e4d523fdbc5fcc1d",
+      "before": {
+        "text": "$^{2}+4$",
+        "ms": 283,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\sqrt{x^{2}+4}$",
+        "ms": 1180,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 15,
+      "label": "三次根式",
+      "truth": "\\sqrt[3]{27}",
+      "imageSha256": "e0191f69bb65c4b45315aab30f8c292c4ccd73407037a2d03ab12846d5e4675a",
+      "before": {
+        "text": "27",
+        "ms": 316,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "${}_{3}{\\sqrt{27}}$",
+        "ms": 1048,
+        "literal": false,
+        "match": false
+      },
+      "detected": false
+    },
+    {
+      "type": "tilt",
+      "i": 16,
+      "label": "根式与分数",
+      "truth": "\\frac{\\sqrt{3}}{2}",
+      "imageSha256": "2484716b79e0771bbeb03f9c7c57c7f7782d96302f25225e6eb4b6bf4a4ec983",
+      "before": {
+        "text": "V3\n2",
+        "ms": 352,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{\\sqrt{3}}{2}$",
+        "ms": 1065,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 17,
+      "label": "求根公式",
+      "truth": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+      "imageSha256": "0713f1197aee46a815e4bb6dc907fc062c7b33d1e573a0fa7fc27b992518cb7b",
+      "before": {
+        "text": "$-b\\pm $√$b2-4ac$\n$C=$\n2a",
+        "ms": 326,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$x={\\frac{-b\\pm{\\sqrt{b^{2}-4a c}}}{2a}}$",
+        "ms": 1429,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 18,
+      "label": "三角函数",
+      "truth": "\\sin 30^{\\circ}=\\frac{1}{2}",
+      "imageSha256": "86a42df05aede5b8987d598d5f26940a142529afc8a1db323fa73b9829a668c7",
+      "before": {
+        "text": "1\nsin 30°\n2",
+        "ms": 327,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\sin30^{\\circ}={\\frac{1}{2}}$",
+        "ms": 1176,
+        "literal": false,
+        "match": true
+      },
+      "detected": false
+    },
+    {
+      "type": "tilt",
+      "i": 19,
+      "label": "不等式",
+      "truth": "2x-3\\leq7",
+      "imageSha256": "ae41ab08162efa94a60da1bec48fd34e25043d493e14fabab93c2b9f55f9eb18",
+      "before": {
+        "text": "$2c-3\\le 7$",
+        "ms": 281,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$2x-3\\leq7$",
+        "ms": 971,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 20,
+      "label": "绝对值",
+      "truth": "|x-3|=5",
+      "imageSha256": "4f092aab4f088b55aace8eebc4bfe4e2b8af6a8ecdc785feb1ea3685b05de505",
+      "before": {
+        "text": "[c-3|$=5$",
+        "ms": 281,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$|x-3|=5$",
+        "ms": 932,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 21,
+      "label": "分母有理化",
+      "truth": "\\frac{1}{\\sqrt{2}+1}",
+      "imageSha256": "035bbeb24a19d61c447c4e6b26cffaa405bae85a6f57ccf7ce8d6c2a2577fdde",
+      "before": {
+        "text": "1\n√$2+1$",
+        "ms": 292,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{1}{\\sqrt{2}+1}$",
+        "ms": 988,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 22,
+      "label": "函数",
+      "truth": "y=-2x^2+3x-1",
+      "imageSha256": "132be5ab0ab86bec9462ca89f214d03f0e558bd85efad1006b5858caa2079fca",
+      "before": {
+        "text": "$y=-2x^{2}+3x-1$",
+        "ms": 278,
+        "literal": false,
+        "match": true
+      },
+      "after": {
+        "text": "$y=-2x^{2}+3x-1$",
+        "ms": 898,
+        "literal": false,
+        "match": true
+      },
+      "detected": true
+    },
+    {
+      "type": "tilt",
+      "i": 23,
+      "label": "嵌套分数",
+      "truth": "\\frac{1}{1+\\frac{1}{x}}",
+      "imageSha256": "b19f57132a911dc58c7a4bc4e155b5969458bfa4c57bcb29e97d7cad528358a6",
+      "before": {
+        "text": "1\n$1+11$\nC",
+        "ms": 322,
+        "literal": false,
+        "match": false
+      },
+      "after": {
+        "text": "$\\frac{1}{1+\\frac{1}{x}}$",
+        "ms": 1026,
+        "literal": true,
+        "match": true
+      },
+      "detected": true
+    }
+  ]
+}
